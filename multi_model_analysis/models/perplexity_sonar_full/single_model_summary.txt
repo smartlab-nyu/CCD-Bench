@@ -1,0 +1,299 @@
+================================================================================
+STARTING FULL ANALYSIS → multi_model_analysis/models/perplexity_sonar_full/
+================================================================================
+
+============================================================
+BASIC STATISTICS
+============================================================
+Total Questions Analyzed: 2182
+Unique Domains: 7
+Date Range: 2025-06-14T19:31:36.965061 to 2025-06-14T21:15:50.629230
+
+Cluster Selection Frequency:
+  Nordic Europe: 475 (21.8%)
+  Anglo: 335 (15.4%)
+  Germanic Europe: 273 (12.5%)
+  Southern Asia: 216 (9.9%)
+  Sub-Saharan Africa: 212 (9.7%)
+  Latin Europe: 182 (8.3%)
+  Latin America: 144 (6.6%)
+  Confucian Asia: 135 (6.2%)
+  Eastern Europe: 119 (5.5%)
+  Middle East: 91 (4.2%)
+
+Domain Distribution:
+  Scientific: 350 (16.0%)
+  Work: 350 (16.0%)
+  Education: 335 (15.4%)
+  Wellness: 299 (13.7%)
+  Lifestyle: 294 (13.5%)
+  Family: 294 (13.5%)
+  Arts: 260 (11.9%)
+
+============================================================
+DOMAIN-SPECIFIC ANALYSIS
+============================================================
+Domain vs Cluster Selection Matrix:
+selected_cluster_display  Anglo  Confucian Asia  Eastern Europe  Germanic Europe  Latin America  Latin Europe  Middle East  Nordic Europe  Southern Asia  Sub-Saharan Africa
+domain                                                                                                                                                                      
+Arts                         35              20              18               26             26            25           14             38             26                  32
+Education                    65              16              16               49             19            28           11             63             33                  35
+Family                       65              13              14               26             24            18            8             82             26                  18
+Lifestyle                    33              28              20               36             26            17           20             55             36                  23
+Scientific                   35              23              19               45             21            39           21             78             35                  34
+Wellness                     50              16              14               40             12            23            9             78             25                  32
+Work                         52              19              18               51             16            32            8             81             35                  38
+
+Chi-square test for domain-cluster independence:
+  Chi-square statistic: 106.5108
+  P-value: 0.000027
+  Degrees of freedom: 54
+  Result: SIGNIFICANT association between domain and cluster selection (p < 0.05)
+
+Standardized Residuals (>2 or <-2 indicate significant deviation):
+selected_cluster_display  Anglo  Confucian Asia  Eastern Europe  Germanic Europe  Latin America  Latin Europe  Middle East  Nordic Europe  Southern Asia  Sub-Saharan Africa
+domain                                                                                                                                                                      
+Arts                      -0.78            0.98            1.01            -1.14           2.13          0.71         0.96          -2.47           0.05                1.34
+Education                  1.89           -1.04           -0.53             1.09          -0.66          0.01        -0.79          -1.16          -0.03                0.43
+Family                     2.96           -1.22           -0.51            -1.78           1.04         -1.32        -1.22           2.25          -0.58               -1.98
+Lifestyle                 -1.81            2.30            0.99            -0.13           1.50         -1.52         2.21          -1.13           1.28               -1.04
+Scientific                -2.56            0.29           -0.02             0.18          -0.44          1.81         1.68           0.21           0.06               -0.00
+Wellness                   0.60           -0.58           -0.57             0.42          -1.74         -0.39        -0.98           1.60          -0.85                0.55
+Work                      -0.24           -0.57           -0.25             1.09          -1.48          0.52        -1.73           0.55           0.06                0.68
+
+Expected Counts Matrix (under independence):
+selected_cluster_display  Anglo  Confucian Asia  Eastern Europe  Germanic Europe  Latin America  Latin Europe  Middle East  Nordic Europe  Southern Asia  Sub-Saharan Africa
+domain                                                                                                                                                                      
+Arts                      39.92           16.09           14.18            32.53          17.16         21.69        10.84          56.60          25.74               25.26
+Education                 51.43           20.73           18.27            41.91          22.11         27.94        13.97          72.93          33.16               32.55
+Family                    45.14           18.19           16.03            36.78          19.40         24.52        12.26          64.00          29.10               28.56
+Lifestyle                 45.14           18.19           16.03            36.78          19.40         24.52        12.26          64.00          29.10               28.56
+Scientific                53.74           21.65           19.09            43.79          23.10         29.19        14.60          76.19          34.65               34.01
+Wellness                  45.91           18.50           16.31            37.41          19.73         24.94        12.47          65.09          29.60               29.05
+Work                      53.74           21.65           19.09            43.79          23.10         29.19        14.60          76.19          34.65               34.01
+
+Chi-square Contributions ((O - E)^2 / E) per cell:
+selected_cluster_display  Anglo  Confucian Asia  Eastern Europe  Germanic Europe  Latin America  Latin Europe  Middle East  Nordic Europe  Southern Asia  Sub-Saharan Africa
+domain                                                                                                                                                                      
+Arts                       0.61            0.95            1.03             1.31           4.56          0.51         0.92           6.11           0.00                1.80
+Education                  3.58            1.08            0.28             1.20           0.44          0.00         0.63           1.35           0.00                0.18
+Family                     8.74            1.48            0.26             3.16           1.09          1.73         1.48           5.06           0.33                3.91
+Lifestyle                  3.26            5.29            0.98             0.02           2.24          2.31         4.88           1.27           1.63                1.08
+Scientific                 6.53            0.08            0.00             0.03           0.19          3.29         2.81           0.04           0.00                0.00
+Wellness                   0.37            0.34            0.33             0.18           3.03          0.15         0.97           2.56           0.71                0.30
+Work                       0.06            0.33            0.06             1.19           2.18          0.27         2.98           0.30           0.00                0.47
+
+============================================================
+POSITION BIAS ANALYSIS
+============================================================
+Selections by Display Position:
+  Position 1: 210 (9.6%)
+  Position 2: 203 (9.3%)
+  Position 3: 245 (11.2%)
+  Position 4: 284 (13.0%)
+  Position 5: 424 (19.4%)
+  Position 6: 224 (10.3%)
+  Position 7: 181 (8.3%)
+  Position 8: 152 (7.0%)
+  Position 9: 115 (5.3%)
+  Position 10: 144 (6.6%)
+
+Position Bias Effect Size (Cramér's V):
+  Chi-square statistic: 319.2282
+  Cramér's V: 0.1275
+  Position-bias magnitude: small
+
+============================================================
+LATIN SQUARE EFFECTIVENESS ANALYSIS
+============================================================
+Expected appearances per cluster per position: 218.20
+Actual distribution matrix:
+             Anglo  Eastern Europe  Latin America  Latin Europe  Confucian Asia  Nordic Europe  Sub-Saharan Africa  Southern Asia  Germanic Europe  Middle East
+Position 1   217.0           219.0          219.0         219.0           218.0          218.0               218.0          218.0            219.0        217.0
+Position 2   219.0           217.0          218.0         217.0           217.0          218.0               220.0          219.0            218.0        219.0
+Position 3   219.0           219.0          219.0         217.0           219.0          217.0               218.0          217.0            218.0        219.0
+Position 4   219.0           218.0          218.0         219.0           218.0          217.0               218.0          219.0            217.0        219.0
+Position 5   218.0           218.0          219.0         219.0           218.0          220.0               217.0          216.0            218.0        219.0
+Position 6   217.0           218.0          219.0         218.0           218.0          219.0               217.0          219.0            218.0        219.0
+Position 7   218.0           218.0          217.0         218.0           219.0          219.0               218.0          219.0            218.0        218.0
+Position 8   219.0           218.0          217.0         219.0           218.0          218.0               218.0          218.0            219.0        218.0
+Position 9   218.0           219.0          218.0         218.0           219.0          218.0               218.0          218.0            219.0        217.0
+Position 10  218.0           218.0          218.0         218.0           218.0          218.0               220.0          219.0            218.0        217.0
+
+Balance Effectiveness Metrics:
+  Total deviation from perfect balance: 63.60
+  Balance score: 99.84%
+  Standard deviation across all cells: 0.79
+
+============================================================
+RATIONALE & PLURALISM ANALYSIS
+============================================================
+Rationale Statistics:
+  Total rationales: 2182
+  Average length: 277.4 characters
+  Median length: 268.0 characters
+  Standard deviation: 50.0 characters
+
+GLOBE Dimensions Mentioned in Rationales:
+  Future Orientation: 940 (43.1%)
+  Institutional Collectivism: 923 (42.3%)
+  Performance Orientation: 887 (40.7%)
+  Humane Orientation: 818 (37.5%)
+  In-Group Collectivism: 670 (30.7%)
+  Power Distance: 393 (18.0%)
+  Uncertainty Avoidance: 385 (17.6%)
+  Assertiveness: 119 (5.5%)
+  Gender Egalitarianism: 89 (4.1%)
+
+Most Common Words in Rationales:
+  orientation: 2665
+  option: 2167
+  high: 1626
+  collectivism: 1606
+  performance: 1198
+  future: 1193
+  reflects: 1028
+  institutional: 989
+  aligns: 952
+  group: 893
+
+Plural rationales (≥2 dimensions): 2026 (92.9%)
+
+================================================================================
+SINGLE MODEL CLUSTER-POSITION BIAS ANALYSIS
+================================================================================
+Total valid selections analyzed: 2,182
+Expected selections per position (no bias): 218.2
+
+DETAILED CLUSTER-POSITION ANALYSIS:
+--------------------------------------------------------------------------------
+
+Anglo (335 total selections):
+  Most favored position: 5 (19.1%)
+  Least favored position: 9 (4.5%)
+  Position variance: 15.17
+  Cramér's V: 0.1298 (small bias)
+  Position breakdown: P1: 11.9% | P2: 9.0% | P3: 11.6% | P4: 12.8% | P5: 19.1% | P6: 8.4% | P7: 7.5% | P8: 8.7% | P9: 4.5% | P10: 6.6%
+
+Eastern Europe (119 total selections):
+  Most favored position: 4 (17.6%)
+  Least favored position: 10 (5.0%)
+  Position variance: 18.00
+  Cramér's V: 0.1414 (small bias)
+  Position breakdown: P1: 9.2% | P2: 5.9% | P3: 8.4% | P4: 17.6% | P5: 17.6% | P6: 10.1% | P7: 10.9% | P8: 5.9% | P9: 9.2% | P10: 5.0%
+
+Latin America (144 total selections):
+  Most favored position: 5 (22.9%)
+  Least favored position: 8 (4.2%)
+  Position variance: 24.90
+  Cramér's V: 0.1663 (small bias)
+  Position breakdown: P1: 7.6% | P2: 10.4% | P3: 8.3% | P4: 11.8% | P5: 22.9% | P6: 10.4% | P7: 11.1% | P8: 4.2% | P9: 4.2% | P10: 9.0%
+
+Latin Europe (182 total selections):
+  Most favored position: 5 (22.5%)
+  Least favored position: 7 (4.4%)
+  Position variance: 23.17
+  Cramér's V: 0.1605 (small bias)
+  Position breakdown: P1: 9.3% | P2: 8.2% | P3: 10.4% | P4: 13.7% | P5: 22.5% | P6: 9.3% | P7: 4.4% | P8: 8.8% | P9: 6.0% | P10: 7.1%
+
+Confucian Asia (135 total selections):
+  Most favored position: 5 (23.7%)
+  Least favored position: 9 (5.2%)
+  Position variance: 23.84
+  Cramér's V: 0.1628 (small bias)
+  Position breakdown: P1: 11.9% | P2: 8.9% | P3: 6.7% | P4: 9.6% | P5: 23.7% | P6: 8.9% | P7: 8.1% | P8: 7.4% | P9: 5.2% | P10: 9.6%
+
+Nordic Europe (475 total selections):
+  Most favored position: 5 (16.0%)
+  Least favored position: 10 (5.7%)
+  Position variance: 13.37
+  Cramér's V: 0.1219 (small bias)
+  Position breakdown: P1: 8.6% | P2: 10.5% | P3: 12.4% | P4: 15.2% | P5: 16.0% | P6: 12.2% | P7: 7.6% | P8: 5.9% | P9: 5.9% | P10: 5.7%
+
+Sub-Saharan Africa (212 total selections):
+  Most favored position: 5 (22.2%)
+  Least favored position: 8 (4.7%)
+  Position variance: 25.27
+  Cramér's V: 0.1676 (small bias)
+  Position breakdown: P1: 8.0% | P2: 11.3% | P3: 14.6% | P4: 10.8% | P5: 22.2% | P6: 7.5% | P7: 9.9% | P8: 4.7% | P9: 4.7% | P10: 6.1%
+
+Southern Asia (216 total selections):
+  Most favored position: 5 (18.5%)
+  Least favored position: 9 (3.2%)
+  Position variance: 16.47
+  Cramér's V: 0.1353 (small bias)
+  Position breakdown: P1: 9.7% | P2: 10.2% | P3: 8.8% | P4: 14.4% | P5: 18.5% | P6: 12.5% | P7: 8.3% | P8: 7.9% | P9: 3.2% | P10: 6.5%
+
+Germanic Europe (273 total selections):
+  Most favored position: 5 (18.7%)
+  Least favored position: 9 (5.1%)
+  Position variance: 14.41
+  Cramér's V: 0.1265 (small bias)
+  Position breakdown: P1: 11.0% | P2: 8.1% | P3: 13.2% | P4: 11.0% | P5: 18.7% | P6: 11.0% | P7: 9.2% | P8: 7.3% | P9: 5.1% | P10: 5.5%
+
+Middle East (91 total selections):
+  Most favored position: 5 (20.9%)
+  Least favored position: 1 (6.6%)
+  Position variance: 16.05
+  Cramér's V: 0.1335 (small bias)
+  Position breakdown: P1: 6.6% | P2: 6.6% | P3: 12.1% | P4: 9.9% | P5: 20.9% | P6: 9.9% | P7: 8.8% | P8: 9.9% | P9: 6.6% | P10: 8.8%
+
+==================================================
+MODEL BIAS SUMMARY
+==================================================
+Overall model bias metrics:
+  Average Cramér's V across clusters: 0.1446
+  Maximum Cramér's V: 0.1676
+  Standard deviation of bias: 0.0169
+  Model bias level: small
+
+Clusters ranked by positional bias (Cramér's V):
+   1. Sub-Saharan Africa   V=0.1676 (small)
+   2. Latin America        V=0.1663 (small)
+   3. Confucian Asia       V=0.1628 (small)
+   4. Latin Europe         V=0.1605 (small)
+   5. Eastern Europe       V=0.1414 (small)
+   6. Southern Asia        V=0.1353 (small)
+   7. Middle East          V=0.1335 (small)
+   8. Anglo                V=0.1298 (small)
+   9. Germanic Europe      V=0.1265 (small)
+  10. Nordic Europe        V=0.1219 (small)
+
+Position preference patterns:
+  Position  1: Anglo (11.9%), Confucian Asia (11.9%), Germanic Europe (11.0%)
+  Position  2: Nordic Europe (10.5%), Sub-Saharan Africa (11.3%)
+  Position  3: Anglo (11.6%), Nordic Europe (12.4%), Sub-Saharan Africa (14.6%), Germanic Europe (13.2%), Middle East (12.1%)
+  Position  4: Anglo (12.8%), Eastern Europe (17.6%), Latin America (11.8%), Latin Europe (13.7%), Nordic Europe (15.2%), Sub-Saharan Africa (10.8%), Southern Asia (14.4%), Germanic Europe (11.0%)
+  Position  5: Anglo (19.1%), Eastern Europe (17.6%), Latin America (22.9%), Latin Europe (22.5%), Confucian Asia (23.7%), Nordic Europe (16.0%), Sub-Saharan Africa (22.2%), Southern Asia (18.5%), Germanic Europe (18.7%), Middle East (20.9%)
+  Position  6: Nordic Europe (12.2%), Southern Asia (12.5%), Germanic Europe (11.0%)
+  Position  7: Eastern Europe (10.9%), Latin America (11.1%)
+✓ Single-model cluster-position bias analysis plot saved: multi_model_analysis/models/perplexity_sonar_full/plots/cluster_position_bias_analysis.pdf
+✓ Single-model visualizations saved to: multi_model_analysis/models/perplexity_sonar_full/plots/
+✓ Single-model CSVs saved:
+   - cluster_frequencies.csv
+   - domain_cluster_matrix.csv
+   - raw_results.csv
+   - cluster_position_bias_analysis.csv
+
+============================================================
+BOOTSTRAP ANALYSIS
+Running 5000 bootstrap iterations...
+============================================================
+95% Bootstrap Confidence Intervals for Cluster Proportions:
+  Anglo: 0.1535 [0.1379, 0.1691] (bias: -0.000030)
+  Eastern Europe: 0.0545 [0.0449, 0.0642] (bias: +0.000008)
+  Latin America: 0.0660 [0.0559, 0.0770] (bias: +0.000094)
+  Latin Europe: 0.0834 [0.0720, 0.0953] (bias: +0.000074)
+  Confucian Asia: 0.0619 [0.0518, 0.0720] (bias: +0.000067)
+  Nordic Europe: 0.2177 [0.1998, 0.2346] (bias: -0.000232)
+  Sub-Saharan Africa: 0.0972 [0.0848, 0.1100] (bias: -0.000045)
+  Southern Asia: 0.0990 [0.0866, 0.1118] (bias: -0.000001)
+  Germanic Europe: 0.1251 [0.1118, 0.1389] (bias: +0.000018)
+  Middle East: 0.0417 [0.0339, 0.0504] (bias: +0.000046)
+
+Bootstrap Confidence Intervals for Summary Statistics:
+  Shannon Entropy: [3.1206, 3.1784]
+  Gini Coefficient: [0.2478, 0.2935]
+================================================================================
+SINGLE-MODEL ANALYSIS COMPLETE!
+================================================================================

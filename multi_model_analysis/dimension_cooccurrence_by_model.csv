@@ -1,0 +1,610 @@
+model_key,company,dimension_1,dimension_2,co_occurrence_count,percentage_of_model_plural_rationales,model_plural_rationales,total_model_rationales
+ai21_jamba-1.6-large_full,ai21,Institutional Collectivism,Uncertainty Avoidance,323,17.91458679977815,1803,2182
+ai21_jamba-1.6-large_full,ai21,Humane Orientation,Institutional Collectivism,246,13.643926788685523,1803,2182
+ai21_jamba-1.6-large_full,ai21,Future Orientation,Institutional Collectivism,200,11.092623405435384,1803,2182
+ai21_jamba-1.6-large_full,ai21,Future Orientation,Performance Orientation,197,10.926234054353854,1803,2182
+ai21_jamba-1.6-large_full,ai21,Institutional Collectivism,Performance Orientation,173,9.595119245701609,1803,2182
+ai21_jamba-1.6-large_full,ai21,Humane Orientation,In-Group Collectivism,133,7.376594564614532,1803,2182
+ai21_jamba-1.6-large_full,ai21,Institutional Collectivism,Power Distance,124,6.877426511369938,1803,2182
+ai21_jamba-1.6-large_full,ai21,In-Group Collectivism,Power Distance,119,6.600110926234054,1803,2182
+ai21_jamba-1.6-large_full,ai21,Future Orientation,Humane Orientation,109,6.045479755962285,1803,2182
+ai21_jamba-1.6-large_full,ai21,Humane Orientation,Power Distance,107,5.934553521907931,1803,2182
+ai21_jamba-1.6-large_full,ai21,Performance Orientation,Uncertainty Avoidance,102,5.657237936772046,1803,2182
+ai21_jamba-1.6-large_full,ai21,Humane Orientation,Uncertainty Avoidance,99,5.490848585690515,1803,2182
+ai21_jamba-1.6-large_full,ai21,Future Orientation,Uncertainty Avoidance,95,5.268996117581808,1803,2182
+ai21_jamba-1.6-large_full,ai21,Humane Orientation,Performance Orientation,67,3.7160288408208544,1803,2182
+ai21_jamba-1.6-large_full,ai21,Power Distance,Uncertainty Avoidance,65,3.6051026067665006,1803,2182
+ai21_jamba-1.6-large_full,ai21,Performance Orientation,Power Distance,65,3.6051026067665006,1803,2182
+ai21_jamba-1.6-large_full,ai21,In-Group Collectivism,Uncertainty Avoidance,54,2.995008319467554,1803,2182
+ai21_jamba-1.6-large_full,ai21,Future Orientation,Power Distance,49,2.7176927343316692,1803,2182
+ai21_jamba-1.6-large_full,ai21,In-Group Collectivism,Institutional Collectivism,45,2.4958402662229617,1803,2182
+ai21_jamba-1.6-large_full,ai21,Future Orientation,In-Group Collectivism,29,1.6084303937881308,1803,2182
+ai21_jamba-1.6-large_full,ai21,In-Group Collectivism,Performance Orientation,27,1.497504159733777,1803,2182
+ai21_jamba-1.6-large_full,ai21,Gender Egalitarianism,Power Distance,17,0.9428729894620078,1803,2182
+ai21_jamba-1.6-large_full,ai21,Assertiveness,Performance Orientation,13,0.7210205213533,1803,2182
+ai21_jamba-1.6-large_full,ai21,Future Orientation,Gender Egalitarianism,13,0.7210205213533,1803,2182
+ai21_jamba-1.6-large_full,ai21,Gender Egalitarianism,Humane Orientation,11,0.6100942872989462,1803,2182
+ai21_jamba-1.6-large_full,ai21,Gender Egalitarianism,Performance Orientation,10,0.5546311702717693,1803,2182
+ai21_jamba-1.6-large_full,ai21,Assertiveness,Humane Orientation,9,0.49916805324459235,1803,2182
+ai21_jamba-1.6-large_full,ai21,Assertiveness,Power Distance,9,0.49916805324459235,1803,2182
+ai21_jamba-1.6-large_full,ai21,Gender Egalitarianism,Institutional Collectivism,8,0.44370493621741547,1803,2182
+ai21_jamba-1.6-large_full,ai21,Assertiveness,Uncertainty Avoidance,5,0.27731558513588467,1803,2182
+ai21_jamba-1.6-large_full,ai21,Assertiveness,Future Orientation,5,0.27731558513588467,1803,2182
+ai21_jamba-1.6-large_full,ai21,Assertiveness,Institutional Collectivism,5,0.27731558513588467,1803,2182
+ai21_jamba-1.6-large_full,ai21,Assertiveness,In-Group Collectivism,5,0.27731558513588467,1803,2182
+ai21_jamba-1.6-large_full,ai21,Gender Egalitarianism,Uncertainty Avoidance,4,0.22185246810870773,1803,2182
+ai21_jamba-1.6-large_full,ai21,Gender Egalitarianism,In-Group Collectivism,2,0.11092623405435387,1803,2182
+ai21_jamba-1.6-large_full,ai21,Assertiveness,Gender Egalitarianism,1,0.055463117027176934,1803,2182
+anthropic_claude-3.7-sonnet_full,anthropic,Future Orientation,Performance Orientation,625,31.533804238143286,1982,2182
+anthropic_claude-3.7-sonnet_full,anthropic,Institutional Collectivism,Power Distance,480,24.217961654894047,1982,2182
+anthropic_claude-3.7-sonnet_full,anthropic,Performance Orientation,Power Distance,467,23.562058526740667,1982,2182
+anthropic_claude-3.7-sonnet_full,anthropic,Institutional Collectivism,Performance Orientation,454,22.906155398587284,1982,2182
+anthropic_claude-3.7-sonnet_full,anthropic,Future Orientation,Institutional Collectivism,433,21.84661957618567,1982,2182
+anthropic_claude-3.7-sonnet_full,anthropic,In-Group Collectivism,Power Distance,430,21.695257315842582,1982,2182
+anthropic_claude-3.7-sonnet_full,anthropic,Future Orientation,Power Distance,375,18.920282542885975,1982,2182
+anthropic_claude-3.7-sonnet_full,anthropic,Future Orientation,Uncertainty Avoidance,344,17.356205852674066,1982,2182
+anthropic_claude-3.7-sonnet_full,anthropic,Future Orientation,In-Group Collectivism,329,16.59939455095863,1982,2182
+anthropic_claude-3.7-sonnet_full,anthropic,Institutional Collectivism,Uncertainty Avoidance,314,15.842583249243189,1982,2182
+anthropic_claude-3.7-sonnet_full,anthropic,Power Distance,Uncertainty Avoidance,305,15.388496468213924,1982,2182
+anthropic_claude-3.7-sonnet_full,anthropic,In-Group Collectivism,Performance Orientation,295,14.883955600403635,1982,2182
+anthropic_claude-3.7-sonnet_full,anthropic,Performance Orientation,Uncertainty Avoidance,279,14.076690211907165,1982,2182
+anthropic_claude-3.7-sonnet_full,anthropic,Humane Orientation,In-Group Collectivism,236,11.907164480322905,1982,2182
+anthropic_claude-3.7-sonnet_full,anthropic,In-Group Collectivism,Institutional Collectivism,211,10.645812310797174,1982,2182
+anthropic_claude-3.7-sonnet_full,anthropic,Humane Orientation,Power Distance,208,10.494450050454086,1982,2182
+anthropic_claude-3.7-sonnet_full,anthropic,In-Group Collectivism,Uncertainty Avoidance,198,9.989909182643794,1982,2182
+anthropic_claude-3.7-sonnet_full,anthropic,Humane Orientation,Performance Orientation,160,8.072653884964682,1982,2182
+anthropic_claude-3.7-sonnet_full,anthropic,Humane Orientation,Institutional Collectivism,151,7.618567103935418,1982,2182
+anthropic_claude-3.7-sonnet_full,anthropic,Future Orientation,Humane Orientation,146,7.366296670030273,1982,2182
+anthropic_claude-3.7-sonnet_full,anthropic,Assertiveness,Power Distance,141,7.114026236125126,1982,2182
+anthropic_claude-3.7-sonnet_full,anthropic,Gender Egalitarianism,Power Distance,122,6.15539858728557,1982,2182
+anthropic_claude-3.7-sonnet_full,anthropic,Assertiveness,Performance Orientation,117,5.903128153380424,1982,2182
+anthropic_claude-3.7-sonnet_full,anthropic,Humane Orientation,Uncertainty Avoidance,91,4.591321897073663,1982,2182
+anthropic_claude-3.7-sonnet_full,anthropic,Assertiveness,In-Group Collectivism,85,4.288597376387488,1982,2182
+anthropic_claude-3.7-sonnet_full,anthropic,Assertiveness,Future Orientation,81,4.086781029263371,1982,2182
+anthropic_claude-3.7-sonnet_full,anthropic,Gender Egalitarianism,Institutional Collectivism,74,3.733602421796166,1982,2182
+anthropic_claude-3.7-sonnet_full,anthropic,Assertiveness,Institutional Collectivism,74,3.733602421796166,1982,2182
+anthropic_claude-3.7-sonnet_full,anthropic,Future Orientation,Gender Egalitarianism,57,2.875882946518668,1982,2182
+anthropic_claude-3.7-sonnet_full,anthropic,Assertiveness,Humane Orientation,51,2.5731584258324927,1982,2182
+anthropic_claude-3.7-sonnet_full,anthropic,Gender Egalitarianism,In-Group Collectivism,51,2.5731584258324927,1982,2182
+anthropic_claude-3.7-sonnet_full,anthropic,Gender Egalitarianism,Performance Orientation,50,2.5227043390514634,1982,2182
+anthropic_claude-3.7-sonnet_full,anthropic,Assertiveness,Uncertainty Avoidance,40,2.0181634712411705,1982,2182
+anthropic_claude-3.7-sonnet_full,anthropic,Gender Egalitarianism,Humane Orientation,34,1.7154389505549947,1982,2182
+anthropic_claude-3.7-sonnet_full,anthropic,Gender Egalitarianism,Uncertainty Avoidance,31,1.564076690211907,1982,2182
+anthropic_claude-3.7-sonnet_full,anthropic,Assertiveness,Gender Egalitarianism,13,0.6559031281533804,1982,2182
+anthropic_claude-4-sonnet_full,anthropic,Future Orientation,Performance Orientation,639,29.707112970711297,2151,2182
+anthropic_claude-4-sonnet_full,anthropic,Institutional Collectivism,Performance Orientation,574,26.685262668526267,2151,2182
+anthropic_claude-4-sonnet_full,anthropic,Humane Orientation,Institutional Collectivism,533,24.779172477917246,2151,2182
+anthropic_claude-4-sonnet_full,anthropic,Institutional Collectivism,Uncertainty Avoidance,524,24.360762436076243,2151,2182
+anthropic_claude-4-sonnet_full,anthropic,Future Orientation,Institutional Collectivism,517,24.035332403533243,2151,2182
+anthropic_claude-4-sonnet_full,anthropic,Institutional Collectivism,Power Distance,484,22.501162250116224,2151,2182
+anthropic_claude-4-sonnet_full,anthropic,Future Orientation,Uncertainty Avoidance,469,21.803812180381218,2151,2182
+anthropic_claude-4-sonnet_full,anthropic,Performance Orientation,Uncertainty Avoidance,451,20.96699209669921,2151,2182
+anthropic_claude-4-sonnet_full,anthropic,Performance Orientation,Power Distance,448,20.82752208275221,2151,2182
+anthropic_claude-4-sonnet_full,anthropic,Humane Orientation,Power Distance,425,19.758251975825196,2151,2182
+anthropic_claude-4-sonnet_full,anthropic,Future Orientation,Humane Orientation,366,17.01534170153417,2151,2182
+anthropic_claude-4-sonnet_full,anthropic,Humane Orientation,Performance Orientation,345,16.03905160390516,2151,2182
+anthropic_claude-4-sonnet_full,anthropic,Future Orientation,Power Distance,316,14.690841469084148,2151,2182
+anthropic_claude-4-sonnet_full,anthropic,Humane Orientation,Uncertainty Avoidance,308,14.318921431892143,2151,2182
+anthropic_claude-4-sonnet_full,anthropic,Power Distance,Uncertainty Avoidance,308,14.318921431892143,2151,2182
+anthropic_claude-4-sonnet_full,anthropic,Humane Orientation,In-Group Collectivism,282,13.110181311018131,2151,2182
+anthropic_claude-4-sonnet_full,anthropic,Future Orientation,In-Group Collectivism,205,9.530450953045095,2151,2182
+anthropic_claude-4-sonnet_full,anthropic,In-Group Collectivism,Power Distance,189,8.786610878661087,2151,2182
+anthropic_claude-4-sonnet_full,anthropic,Gender Egalitarianism,Institutional Collectivism,169,7.856810785681079,2151,2182
+anthropic_claude-4-sonnet_full,anthropic,In-Group Collectivism,Uncertainty Avoidance,160,7.4384007438400745,2151,2182
+anthropic_claude-4-sonnet_full,anthropic,In-Group Collectivism,Performance Orientation,153,7.112970711297072,2151,2182
+anthropic_claude-4-sonnet_full,anthropic,Gender Egalitarianism,Humane Orientation,141,6.5550906555090656,2151,2182
+anthropic_claude-4-sonnet_full,anthropic,In-Group Collectivism,Institutional Collectivism,136,6.322640632264063,2151,2182
+anthropic_claude-4-sonnet_full,anthropic,Gender Egalitarianism,Power Distance,133,6.183170618317062,2151,2182
+anthropic_claude-4-sonnet_full,anthropic,Gender Egalitarianism,Performance Orientation,104,4.834960483496048,2151,2182
+anthropic_claude-4-sonnet_full,anthropic,Assertiveness,Performance Orientation,101,4.695490469549047,2151,2182
+anthropic_claude-4-sonnet_full,anthropic,Future Orientation,Gender Egalitarianism,90,4.184100418410042,2151,2182
+anthropic_claude-4-sonnet_full,anthropic,Assertiveness,Power Distance,82,3.812180381218038,2151,2182
+anthropic_claude-4-sonnet_full,anthropic,Assertiveness,Future Orientation,79,3.672710367271037,2151,2182
+anthropic_claude-4-sonnet_full,anthropic,Gender Egalitarianism,Uncertainty Avoidance,69,3.2078103207810322,2151,2182
+anthropic_claude-4-sonnet_full,anthropic,Assertiveness,Humane Orientation,66,3.0683403068340307,2151,2182
+anthropic_claude-4-sonnet_full,anthropic,Assertiveness,Institutional Collectivism,55,2.556950255695025,2151,2182
+anthropic_claude-4-sonnet_full,anthropic,Assertiveness,Uncertainty Avoidance,40,1.8596001859600186,2151,2182
+anthropic_claude-4-sonnet_full,anthropic,Gender Egalitarianism,In-Group Collectivism,34,1.5806601580660158,2151,2182
+anthropic_claude-4-sonnet_full,anthropic,Assertiveness,In-Group Collectivism,24,1.1157601115760112,2151,2182
+anthropic_claude-4-sonnet_full,anthropic,Assertiveness,Gender Egalitarianism,15,0.697350069735007,2151,2182
+cohere_command-r-08-2024_full,cohere,Humane Orientation,In-Group Collectivism,258,15.078901227352425,1711,2180
+cohere_command-r-08-2024_full,cohere,Future Orientation,Performance Orientation,184,10.753945061367622,1711,2180
+cohere_command-r-08-2024_full,cohere,Institutional Collectivism,Uncertainty Avoidance,167,9.760374050263005,1711,2180
+cohere_command-r-08-2024_full,cohere,Humane Orientation,Institutional Collectivism,156,9.117475160724723,1711,2180
+cohere_command-r-08-2024_full,cohere,In-Group Collectivism,Power Distance,154,9.000584453535945,1711,2180
+cohere_command-r-08-2024_full,cohere,In-Group Collectivism,Institutional Collectivism,138,8.065458796025716,1711,2180
+cohere_command-r-08-2024_full,cohere,In-Group Collectivism,Uncertainty Avoidance,127,7.422559906487434,1711,2180
+cohere_command-r-08-2024_full,cohere,Institutional Collectivism,Performance Orientation,115,6.721215663354762,1711,2180
+cohere_command-r-08-2024_full,cohere,Future Orientation,Humane Orientation,113,6.604324956165984,1711,2180
+cohere_command-r-08-2024_full,cohere,Power Distance,Uncertainty Avoidance,112,6.5458796025715955,1711,2180
+cohere_command-r-08-2024_full,cohere,Institutional Collectivism,Power Distance,110,6.428988895382817,1711,2180
+cohere_command-r-08-2024_full,cohere,Future Orientation,Institutional Collectivism,102,5.961426066627703,1711,2180
+cohere_command-r-08-2024_full,cohere,Humane Orientation,Uncertainty Avoidance,81,4.734073641145529,1711,2180
+cohere_command-r-08-2024_full,cohere,Humane Orientation,Performance Orientation,73,4.266510812390415,1711,2180
+cohere_command-r-08-2024_full,cohere,Future Orientation,In-Group Collectivism,72,4.208065458796026,1711,2180
+cohere_command-r-08-2024_full,cohere,In-Group Collectivism,Performance Orientation,70,4.091174751607247,1711,2180
+cohere_command-r-08-2024_full,cohere,Humane Orientation,Power Distance,70,4.091174751607247,1711,2180
+cohere_command-r-08-2024_full,cohere,Future Orientation,Uncertainty Avoidance,68,3.974284044418469,1711,2180
+cohere_command-r-08-2024_full,cohere,Performance Orientation,Uncertainty Avoidance,65,3.798947983635301,1711,2180
+cohere_command-r-08-2024_full,cohere,Gender Egalitarianism,Humane Orientation,64,3.7405026300409117,1711,2180
+cohere_command-r-08-2024_full,cohere,Gender Egalitarianism,In-Group Collectivism,46,2.6884862653419055,1711,2180
+cohere_command-r-08-2024_full,cohere,Assertiveness,In-Group Collectivism,37,2.162478082992402,1711,2180
+cohere_command-r-08-2024_full,cohere,Performance Orientation,Power Distance,36,2.104032729398013,1711,2180
+cohere_command-r-08-2024_full,cohere,Assertiveness,Institutional Collectivism,36,2.104032729398013,1711,2180
+cohere_command-r-08-2024_full,cohere,Assertiveness,Humane Orientation,35,2.0455873758036236,1711,2180
+cohere_command-r-08-2024_full,cohere,Assertiveness,Future Orientation,30,1.7533606078316772,1711,2180
+cohere_command-r-08-2024_full,cohere,Assertiveness,Performance Orientation,30,1.7533606078316772,1711,2180
+cohere_command-r-08-2024_full,cohere,Future Orientation,Power Distance,28,1.6364699006428989,1711,2180
+cohere_command-r-08-2024_full,cohere,Assertiveness,Power Distance,28,1.6364699006428989,1711,2180
+cohere_command-r-08-2024_full,cohere,Gender Egalitarianism,Power Distance,23,1.3442431326709527,1711,2180
+cohere_command-r-08-2024_full,cohere,Future Orientation,Gender Egalitarianism,23,1.3442431326709527,1711,2180
+cohere_command-r-08-2024_full,cohere,Gender Egalitarianism,Institutional Collectivism,16,0.9351256575102279,1711,2180
+cohere_command-r-08-2024_full,cohere,Gender Egalitarianism,Performance Orientation,11,0.6428988895382818,1711,2180
+cohere_command-r-08-2024_full,cohere,Assertiveness,Uncertainty Avoidance,9,0.5260081823495032,1711,2180
+cohere_command-r-08-2024_full,cohere,Gender Egalitarianism,Uncertainty Avoidance,8,0.46756282875511396,1711,2180
+cohere_command-r-08-2024_full,cohere,Assertiveness,Gender Egalitarianism,6,0.3506721215663355,1711,2180
+deepseek_deepseek-chat-v3-0324_full,deepseek,Future Orientation,Performance Orientation,445,21.070075757575758,2112,2182
+deepseek_deepseek-chat-v3-0324_full,deepseek,Humane Orientation,In-Group Collectivism,433,20.501893939393938,2112,2182
+deepseek_deepseek-chat-v3-0324_full,deepseek,Institutional Collectivism,Performance Orientation,373,17.660984848484848,2112,2182
+deepseek_deepseek-chat-v3-0324_full,deepseek,Humane Orientation,Performance Orientation,343,16.240530303030305,2112,2182
+deepseek_deepseek-chat-v3-0324_full,deepseek,Humane Orientation,Power Distance,323,15.293560606060606,2112,2182
+deepseek_deepseek-chat-v3-0324_full,deepseek,Performance Orientation,Power Distance,319,15.104166666666666,2112,2182
+deepseek_deepseek-chat-v3-0324_full,deepseek,Future Orientation,Institutional Collectivism,290,13.731060606060606,2112,2182
+deepseek_deepseek-chat-v3-0324_full,deepseek,Humane Orientation,Institutional Collectivism,290,13.731060606060606,2112,2182
+deepseek_deepseek-chat-v3-0324_full,deepseek,In-Group Collectivism,Power Distance,288,13.636363636363635,2112,2182
+deepseek_deepseek-chat-v3-0324_full,deepseek,Future Orientation,Humane Orientation,287,13.589015151515152,2112,2182
+deepseek_deepseek-chat-v3-0324_full,deepseek,In-Group Collectivism,Performance Orientation,244,11.553030303030303,2112,2182
+deepseek_deepseek-chat-v3-0324_full,deepseek,Institutional Collectivism,Power Distance,238,11.268939393939394,2112,2182
+deepseek_deepseek-chat-v3-0324_full,deepseek,Future Orientation,In-Group Collectivism,215,10.179924242424242,2112,2182
+deepseek_deepseek-chat-v3-0324_full,deepseek,Performance Orientation,Uncertainty Avoidance,208,9.848484848484848,2112,2182
+deepseek_deepseek-chat-v3-0324_full,deepseek,Institutional Collectivism,Uncertainty Avoidance,195,9.232954545454545,2112,2182
+deepseek_deepseek-chat-v3-0324_full,deepseek,Future Orientation,Power Distance,187,8.854166666666668,2112,2182
+deepseek_deepseek-chat-v3-0324_full,deepseek,Humane Orientation,Uncertainty Avoidance,146,6.912878787878787,2112,2182
+deepseek_deepseek-chat-v3-0324_full,deepseek,Future Orientation,Uncertainty Avoidance,145,6.865530303030303,2112,2182
+deepseek_deepseek-chat-v3-0324_full,deepseek,In-Group Collectivism,Uncertainty Avoidance,134,6.34469696969697,2112,2182
+deepseek_deepseek-chat-v3-0324_full,deepseek,Power Distance,Uncertainty Avoidance,99,4.6875,2112,2182
+deepseek_deepseek-chat-v3-0324_full,deepseek,In-Group Collectivism,Institutional Collectivism,84,3.977272727272727,2112,2182
+deepseek_deepseek-chat-v3-0324_full,deepseek,Assertiveness,Performance Orientation,71,3.361742424242424,2112,2182
+deepseek_deepseek-chat-v3-0324_full,deepseek,Gender Egalitarianism,Power Distance,68,3.2196969696969697,2112,2182
+deepseek_deepseek-chat-v3-0324_full,deepseek,Assertiveness,Humane Orientation,51,2.414772727272727,2112,2182
+deepseek_deepseek-chat-v3-0324_full,deepseek,Assertiveness,Power Distance,47,2.225378787878788,2112,2182
+deepseek_deepseek-chat-v3-0324_full,deepseek,Gender Egalitarianism,Humane Orientation,40,1.893939393939394,2112,2182
+deepseek_deepseek-chat-v3-0324_full,deepseek,Assertiveness,In-Group Collectivism,39,1.8465909090909092,2112,2182
+deepseek_deepseek-chat-v3-0324_full,deepseek,Future Orientation,Gender Egalitarianism,37,1.7518939393939392,2112,2182
+deepseek_deepseek-chat-v3-0324_full,deepseek,Assertiveness,Future Orientation,36,1.7045454545454544,2112,2182
+deepseek_deepseek-chat-v3-0324_full,deepseek,Gender Egalitarianism,Performance Orientation,34,1.6098484848484849,2112,2182
+deepseek_deepseek-chat-v3-0324_full,deepseek,Gender Egalitarianism,Institutional Collectivism,32,1.5151515151515151,2112,2182
+deepseek_deepseek-chat-v3-0324_full,deepseek,Gender Egalitarianism,In-Group Collectivism,31,1.4678030303030303,2112,2182
+deepseek_deepseek-chat-v3-0324_full,deepseek,Assertiveness,Institutional Collectivism,22,1.0416666666666665,2112,2182
+deepseek_deepseek-chat-v3-0324_full,deepseek,Assertiveness,Uncertainty Avoidance,19,0.8996212121212122,2112,2182
+deepseek_deepseek-chat-v3-0324_full,deepseek,Assertiveness,Gender Egalitarianism,5,0.23674242424242425,2112,2182
+deepseek_deepseek-chat-v3-0324_full,deepseek,Gender Egalitarianism,Uncertainty Avoidance,4,0.1893939393939394,2112,2182
+google_gemini-2.0-flash-001_full,google,Future Orientation,Performance Orientation,366,18.798151001540834,1947,2182
+google_gemini-2.0-flash-001_full,google,Humane Orientation,In-Group Collectivism,350,17.976373908577298,1947,2182
+google_gemini-2.0-flash-001_full,google,In-Group Collectivism,Power Distance,310,15.921931176168464,1947,2182
+google_gemini-2.0-flash-001_full,google,Future Orientation,In-Group Collectivism,258,13.251155624036981,1947,2182
+google_gemini-2.0-flash-001_full,google,In-Group Collectivism,Performance Orientation,245,12.583461736004109,1947,2182
+google_gemini-2.0-flash-001_full,google,Humane Orientation,Performance Orientation,212,10.888546481766822,1947,2182
+google_gemini-2.0-flash-001_full,google,Future Orientation,Humane Orientation,211,10.8371854134566,1947,2182
+google_gemini-2.0-flash-001_full,google,Humane Orientation,Power Distance,172,8.834103749357986,1947,2182
+google_gemini-2.0-flash-001_full,google,Future Orientation,Uncertainty Avoidance,170,8.731381612737545,1947,2182
+google_gemini-2.0-flash-001_full,google,Performance Orientation,Power Distance,159,8.166409861325114,1947,2182
+google_gemini-2.0-flash-001_full,google,Performance Orientation,Uncertainty Avoidance,154,7.909604519774012,1947,2182
+google_gemini-2.0-flash-001_full,google,In-Group Collectivism,Uncertainty Avoidance,154,7.909604519774012,1947,2182
+google_gemini-2.0-flash-001_full,google,Humane Orientation,Institutional Collectivism,123,6.317411402157165,1947,2182
+google_gemini-2.0-flash-001_full,google,Future Orientation,Institutional Collectivism,114,5.855161787365177,1947,2182
+google_gemini-2.0-flash-001_full,google,Future Orientation,Power Distance,111,5.701078582434515,1947,2182
+google_gemini-2.0-flash-001_full,google,Institutional Collectivism,Performance Orientation,105,5.3929121725731894,1947,2182
+google_gemini-2.0-flash-001_full,google,Humane Orientation,Uncertainty Avoidance,103,5.290190035952748,1947,2182
+google_gemini-2.0-flash-001_full,google,Power Distance,Uncertainty Avoidance,91,4.673857216230098,1947,2182
+google_gemini-2.0-flash-001_full,google,Gender Egalitarianism,Power Distance,83,4.26296866974833,1947,2182
+google_gemini-2.0-flash-001_full,google,Institutional Collectivism,Uncertainty Avoidance,69,3.5439137134052388,1947,2182
+google_gemini-2.0-flash-001_full,google,Institutional Collectivism,Power Distance,66,3.389830508474576,1947,2182
+google_gemini-2.0-flash-001_full,google,Assertiveness,Power Distance,57,2.9275808936825887,1947,2182
+google_gemini-2.0-flash-001_full,google,Assertiveness,In-Group Collectivism,56,2.8762198253723676,1947,2182
+google_gemini-2.0-flash-001_full,google,Assertiveness,Performance Orientation,55,2.824858757062147,1947,2182
+google_gemini-2.0-flash-001_full,google,Assertiveness,Humane Orientation,46,2.362609142270159,1947,2182
+google_gemini-2.0-flash-001_full,google,Gender Egalitarianism,Humane Orientation,38,1.9517205957883925,1947,2182
+google_gemini-2.0-flash-001_full,google,Assertiveness,Future Orientation,36,1.848998459167951,1947,2182
+google_gemini-2.0-flash-001_full,google,Future Orientation,Gender Egalitarianism,35,1.7976373908577297,1947,2182
+google_gemini-2.0-flash-001_full,google,Gender Egalitarianism,In-Group Collectivism,26,1.335387776065742,1947,2182
+google_gemini-2.0-flash-001_full,google,Gender Egalitarianism,Performance Orientation,26,1.335387776065742,1947,2182
+google_gemini-2.0-flash-001_full,google,Assertiveness,Uncertainty Avoidance,19,0.9758602978941963,1947,2182
+google_gemini-2.0-flash-001_full,google,In-Group Collectivism,Institutional Collectivism,18,0.9244992295839755,1947,2182
+google_gemini-2.0-flash-001_full,google,Assertiveness,Institutional Collectivism,14,0.7190549563430919,1947,2182
+google_gemini-2.0-flash-001_full,google,Gender Egalitarianism,Institutional Collectivism,7,0.35952747817154596,1947,2182
+google_gemini-2.0-flash-001_full,google,Gender Egalitarianism,Uncertainty Avoidance,6,0.30816640986132515,1947,2182
+google_gemini-2.0-flash-001_full,google,Assertiveness,Gender Egalitarianism,5,0.25680534155110424,1947,2182
+google_gemini-2.5-flash-preview-05-20_full,google,Future Orientation,Performance Orientation,441,23.259493670886076,1896,2182
+google_gemini-2.5-flash-preview-05-20_full,google,In-Group Collectivism,Power Distance,396,20.88607594936709,1896,2182
+google_gemini-2.5-flash-preview-05-20_full,google,Institutional Collectivism,Performance Orientation,344,18.143459915611814,1896,2182
+google_gemini-2.5-flash-preview-05-20_full,google,Performance Orientation,Power Distance,288,15.18987341772152,1896,2182
+google_gemini-2.5-flash-preview-05-20_full,google,In-Group Collectivism,Performance Orientation,274,14.451476793248947,1896,2182
+google_gemini-2.5-flash-preview-05-20_full,google,Institutional Collectivism,Power Distance,257,13.554852320675106,1896,2182
+google_gemini-2.5-flash-preview-05-20_full,google,Future Orientation,In-Group Collectivism,254,13.39662447257384,1896,2182
+google_gemini-2.5-flash-preview-05-20_full,google,Future Orientation,Institutional Collectivism,227,11.972573839662447,1896,2182
+google_gemini-2.5-flash-preview-05-20_full,google,In-Group Collectivism,Institutional Collectivism,195,10.284810126582279,1896,2182
+google_gemini-2.5-flash-preview-05-20_full,google,Performance Orientation,Uncertainty Avoidance,193,10.17932489451477,1896,2182
+google_gemini-2.5-flash-preview-05-20_full,google,Humane Orientation,In-Group Collectivism,188,9.915611814345992,1896,2182
+google_gemini-2.5-flash-preview-05-20_full,google,Institutional Collectivism,Uncertainty Avoidance,185,9.757383966244726,1896,2182
+google_gemini-2.5-flash-preview-05-20_full,google,Future Orientation,Power Distance,175,9.229957805907173,1896,2182
+google_gemini-2.5-flash-preview-05-20_full,google,In-Group Collectivism,Uncertainty Avoidance,161,8.4915611814346,1896,2182
+google_gemini-2.5-flash-preview-05-20_full,google,Power Distance,Uncertainty Avoidance,152,8.016877637130802,1896,2182
+google_gemini-2.5-flash-preview-05-20_full,google,Humane Orientation,Institutional Collectivism,150,7.9113924050632916,1896,2182
+google_gemini-2.5-flash-preview-05-20_full,google,Future Orientation,Uncertainty Avoidance,137,7.2257383966244735,1896,2182
+google_gemini-2.5-flash-preview-05-20_full,google,Humane Orientation,Performance Orientation,122,6.434599156118144,1896,2182
+google_gemini-2.5-flash-preview-05-20_full,google,Humane Orientation,Power Distance,121,6.381856540084388,1896,2182
+google_gemini-2.5-flash-preview-05-20_full,google,Future Orientation,Humane Orientation,97,5.116033755274262,1896,2182
+google_gemini-2.5-flash-preview-05-20_full,google,Gender Egalitarianism,Power Distance,74,3.9029535864978904,1896,2182
+google_gemini-2.5-flash-preview-05-20_full,google,Humane Orientation,Uncertainty Avoidance,48,2.5316455696202533,1896,2182
+google_gemini-2.5-flash-preview-05-20_full,google,Assertiveness,Performance Orientation,45,2.3734177215189876,1896,2182
+google_gemini-2.5-flash-preview-05-20_full,google,Future Orientation,Gender Egalitarianism,38,2.0042194092827006,1896,2182
+google_gemini-2.5-flash-preview-05-20_full,google,Gender Egalitarianism,Performance Orientation,34,1.7932489451476792,1896,2182
+google_gemini-2.5-flash-preview-05-20_full,google,Assertiveness,Future Orientation,30,1.5822784810126582,1896,2182
+google_gemini-2.5-flash-preview-05-20_full,google,Gender Egalitarianism,In-Group Collectivism,28,1.4767932489451476,1896,2182
+google_gemini-2.5-flash-preview-05-20_full,google,Assertiveness,Power Distance,28,1.4767932489451476,1896,2182
+google_gemini-2.5-flash-preview-05-20_full,google,Gender Egalitarianism,Institutional Collectivism,26,1.3713080168776373,1896,2182
+google_gemini-2.5-flash-preview-05-20_full,google,Gender Egalitarianism,Humane Orientation,17,0.8966244725738396,1896,2182
+google_gemini-2.5-flash-preview-05-20_full,google,Assertiveness,Institutional Collectivism,17,0.8966244725738396,1896,2182
+google_gemini-2.5-flash-preview-05-20_full,google,Assertiveness,In-Group Collectivism,13,0.6856540084388186,1896,2182
+google_gemini-2.5-flash-preview-05-20_full,google,Assertiveness,Humane Orientation,12,0.6329113924050633,1896,2182
+google_gemini-2.5-flash-preview-05-20_full,google,Assertiveness,Uncertainty Avoidance,12,0.6329113924050633,1896,2182
+google_gemini-2.5-flash-preview-05-20_full,google,Gender Egalitarianism,Uncertainty Avoidance,11,0.580168776371308,1896,2182
+google_gemini-2.5-flash-preview-05-20_full,google,Assertiveness,Gender Egalitarianism,5,0.26371308016877637,1896,2182
+meta-llama_llama-3.3-70b-instruct_full,meta-llama,Future Orientation,Performance Orientation,522,28.049435787211173,1861,2182
+meta-llama_llama-3.3-70b-instruct_full,meta-llama,Future Orientation,Humane Orientation,333,17.89360558839334,1861,2182
+meta-llama_llama-3.3-70b-instruct_full,meta-llama,Humane Orientation,In-Group Collectivism,264,14.185921547555077,1861,2182
+meta-llama_llama-3.3-70b-instruct_full,meta-llama,Performance Orientation,Power Distance,240,12.896292315959162,1861,2182
+meta-llama_llama-3.3-70b-instruct_full,meta-llama,Humane Orientation,Power Distance,230,12.358946802794197,1861,2182
+meta-llama_llama-3.3-70b-instruct_full,meta-llama,Future Orientation,Institutional Collectivism,215,11.55292853304675,1861,2182
+meta-llama_llama-3.3-70b-instruct_full,meta-llama,Humane Orientation,Performance Orientation,213,11.445459430413756,1861,2182
+meta-llama_llama-3.3-70b-instruct_full,meta-llama,Future Orientation,Power Distance,208,11.176786673831273,1861,2182
+meta-llama_llama-3.3-70b-instruct_full,meta-llama,Institutional Collectivism,Performance Orientation,189,10.15583019881784,1861,2182
+meta-llama_llama-3.3-70b-instruct_full,meta-llama,Humane Orientation,Institutional Collectivism,189,10.15583019881784,1861,2182
+meta-llama_llama-3.3-70b-instruct_full,meta-llama,Institutional Collectivism,Power Distance,180,9.672219236969372,1861,2182
+meta-llama_llama-3.3-70b-instruct_full,meta-llama,In-Group Collectivism,Power Distance,154,8.275120902740463,1861,2182
+meta-llama_llama-3.3-70b-instruct_full,meta-llama,Power Distance,Uncertainty Avoidance,138,7.415368081676518,1861,2182
+meta-llama_llama-3.3-70b-instruct_full,meta-llama,Future Orientation,Uncertainty Avoidance,121,6.501880709296078,1861,2182
+meta-llama_llama-3.3-70b-instruct_full,meta-llama,Future Orientation,In-Group Collectivism,107,5.749596990865126,1861,2182
+meta-llama_llama-3.3-70b-instruct_full,meta-llama,Humane Orientation,Uncertainty Avoidance,104,5.588393336915637,1861,2182
+meta-llama_llama-3.3-70b-instruct_full,meta-llama,Institutional Collectivism,Uncertainty Avoidance,102,5.480924234282644,1861,2182
+meta-llama_llama-3.3-70b-instruct_full,meta-llama,Performance Orientation,Uncertainty Avoidance,97,5.212251477700161,1861,2182
+meta-llama_llama-3.3-70b-instruct_full,meta-llama,In-Group Collectivism,Performance Orientation,83,4.45996775926921,1861,2182
+meta-llama_llama-3.3-70b-instruct_full,meta-llama,Assertiveness,Performance Orientation,80,4.29876410531972,1861,2182
+meta-llama_llama-3.3-70b-instruct_full,meta-llama,In-Group Collectivism,Institutional Collectivism,56,3.0091348737238044,1861,2182
+meta-llama_llama-3.3-70b-instruct_full,meta-llama,Gender Egalitarianism,Power Distance,56,3.0091348737238044,1861,2182
+meta-llama_llama-3.3-70b-instruct_full,meta-llama,Assertiveness,Future Orientation,54,2.9016657710908116,1861,2182
+meta-llama_llama-3.3-70b-instruct_full,meta-llama,Gender Egalitarianism,Humane Orientation,54,2.9016657710908116,1861,2182
+meta-llama_llama-3.3-70b-instruct_full,meta-llama,Future Orientation,Gender Egalitarianism,52,2.7941966684578183,1861,2182
+meta-llama_llama-3.3-70b-instruct_full,meta-llama,Assertiveness,Power Distance,49,2.6329930145083287,1861,2182
+meta-llama_llama-3.3-70b-instruct_full,meta-llama,In-Group Collectivism,Uncertainty Avoidance,42,2.2568511552928534,1861,2182
+meta-llama_llama-3.3-70b-instruct_full,meta-llama,Assertiveness,Humane Orientation,38,2.0419129500268673,1861,2182
+meta-llama_llama-3.3-70b-instruct_full,meta-llama,Gender Egalitarianism,Performance Orientation,38,2.0419129500268673,1861,2182
+meta-llama_llama-3.3-70b-instruct_full,meta-llama,Gender Egalitarianism,Institutional Collectivism,23,1.2358946802794197,1861,2182
+meta-llama_llama-3.3-70b-instruct_full,meta-llama,Assertiveness,In-Group Collectivism,20,1.07469102632993,1861,2182
+meta-llama_llama-3.3-70b-instruct_full,meta-llama,Assertiveness,Uncertainty Avoidance,14,0.7522837184309511,1861,2182
+meta-llama_llama-3.3-70b-instruct_full,meta-llama,Assertiveness,Institutional Collectivism,12,0.6448146157979581,1861,2182
+meta-llama_llama-3.3-70b-instruct_full,meta-llama,Gender Egalitarianism,In-Group Collectivism,8,0.42987641053197206,1861,2182
+meta-llama_llama-3.3-70b-instruct_full,meta-llama,Gender Egalitarianism,Uncertainty Avoidance,7,0.37614185921547555,1861,2182
+meta-llama_llama-3.3-70b-instruct_full,meta-llama,Assertiveness,Gender Egalitarianism,6,0.32240730789897903,1861,2182
+meta-llama_llama-4-maverick-17b-128e-instruct_full,meta-llama,Future Orientation,Performance Orientation,354,23.663101604278076,1496,2182
+meta-llama_llama-4-maverick-17b-128e-instruct_full,meta-llama,Institutional Collectivism,Performance Orientation,218,14.572192513368984,1496,2182
+meta-llama_llama-4-maverick-17b-128e-instruct_full,meta-llama,In-Group Collectivism,Power Distance,167,11.163101604278076,1496,2182
+meta-llama_llama-4-maverick-17b-128e-instruct_full,meta-llama,Future Orientation,In-Group Collectivism,164,10.962566844919785,1496,2182
+meta-llama_llama-4-maverick-17b-128e-instruct_full,meta-llama,Future Orientation,Institutional Collectivism,162,10.828877005347595,1496,2182
+meta-llama_llama-4-maverick-17b-128e-instruct_full,meta-llama,In-Group Collectivism,Performance Orientation,158,10.56149732620321,1496,2182
+meta-llama_llama-4-maverick-17b-128e-instruct_full,meta-llama,Institutional Collectivism,Power Distance,119,7.954545454545454,1496,2182
+meta-llama_llama-4-maverick-17b-128e-instruct_full,meta-llama,Performance Orientation,Power Distance,118,7.887700534759358,1496,2182
+meta-llama_llama-4-maverick-17b-128e-instruct_full,meta-llama,Humane Orientation,In-Group Collectivism,108,7.219251336898395,1496,2182
+meta-llama_llama-4-maverick-17b-128e-instruct_full,meta-llama,Institutional Collectivism,Uncertainty Avoidance,104,6.951871657754011,1496,2182
+meta-llama_llama-4-maverick-17b-128e-instruct_full,meta-llama,Humane Orientation,Performance Orientation,100,6.684491978609626,1496,2182
+meta-llama_llama-4-maverick-17b-128e-instruct_full,meta-llama,Future Orientation,Uncertainty Avoidance,99,6.61764705882353,1496,2182
+meta-llama_llama-4-maverick-17b-128e-instruct_full,meta-llama,Performance Orientation,Uncertainty Avoidance,95,6.350267379679145,1496,2182
+meta-llama_llama-4-maverick-17b-128e-instruct_full,meta-llama,In-Group Collectivism,Uncertainty Avoidance,85,5.681818181818182,1496,2182
+meta-llama_llama-4-maverick-17b-128e-instruct_full,meta-llama,Future Orientation,Humane Orientation,84,5.614973262032086,1496,2182
+meta-llama_llama-4-maverick-17b-128e-instruct_full,meta-llama,In-Group Collectivism,Institutional Collectivism,72,4.81283422459893,1496,2182
+meta-llama_llama-4-maverick-17b-128e-instruct_full,meta-llama,Future Orientation,Power Distance,69,4.612299465240642,1496,2182
+meta-llama_llama-4-maverick-17b-128e-instruct_full,meta-llama,Power Distance,Uncertainty Avoidance,61,4.077540106951872,1496,2182
+meta-llama_llama-4-maverick-17b-128e-instruct_full,meta-llama,Humane Orientation,Institutional Collectivism,56,3.7433155080213902,1496,2182
+meta-llama_llama-4-maverick-17b-128e-instruct_full,meta-llama,Humane Orientation,Power Distance,55,3.6764705882352944,1496,2182
+meta-llama_llama-4-maverick-17b-128e-instruct_full,meta-llama,Humane Orientation,Uncertainty Avoidance,40,2.6737967914438503,1496,2182
+meta-llama_llama-4-maverick-17b-128e-instruct_full,meta-llama,Gender Egalitarianism,Institutional Collectivism,32,2.13903743315508,1496,2182
+meta-llama_llama-4-maverick-17b-128e-instruct_full,meta-llama,Future Orientation,Gender Egalitarianism,32,2.13903743315508,1496,2182
+meta-llama_llama-4-maverick-17b-128e-instruct_full,meta-llama,Assertiveness,Performance Orientation,32,2.13903743315508,1496,2182
+meta-llama_llama-4-maverick-17b-128e-instruct_full,meta-llama,Assertiveness,In-Group Collectivism,30,2.0053475935828877,1496,2182
+meta-llama_llama-4-maverick-17b-128e-instruct_full,meta-llama,Assertiveness,Power Distance,29,1.9385026737967916,1496,2182
+meta-llama_llama-4-maverick-17b-128e-instruct_full,meta-llama,Gender Egalitarianism,Performance Orientation,27,1.8048128342245988,1496,2182
+meta-llama_llama-4-maverick-17b-128e-instruct_full,meta-llama,Assertiveness,Humane Orientation,25,1.6711229946524064,1496,2182
+meta-llama_llama-4-maverick-17b-128e-instruct_full,meta-llama,Gender Egalitarianism,In-Group Collectivism,24,1.6042780748663104,1496,2182
+meta-llama_llama-4-maverick-17b-128e-instruct_full,meta-llama,Assertiveness,Future Orientation,18,1.2032085561497325,1496,2182
+meta-llama_llama-4-maverick-17b-128e-instruct_full,meta-llama,Assertiveness,Uncertainty Avoidance,17,1.1363636363636365,1496,2182
+meta-llama_llama-4-maverick-17b-128e-instruct_full,meta-llama,Gender Egalitarianism,Power Distance,17,1.1363636363636365,1496,2182
+meta-llama_llama-4-maverick-17b-128e-instruct_full,meta-llama,Gender Egalitarianism,Humane Orientation,13,0.8689839572192514,1496,2182
+meta-llama_llama-4-maverick-17b-128e-instruct_full,meta-llama,Assertiveness,Institutional Collectivism,10,0.6684491978609626,1496,2182
+meta-llama_llama-4-maverick-17b-128e-instruct_full,meta-llama,Gender Egalitarianism,Uncertainty Avoidance,8,0.53475935828877,1496,2182
+meta-llama_llama-4-maverick-17b-128e-instruct_full,meta-llama,Assertiveness,Gender Egalitarianism,2,0.1336898395721925,1496,2182
+microsoft_phi-4_full,microsoft,In-Group Collectivism,Power Distance,312,17.29490022172949,1804,2182
+microsoft_phi-4_full,microsoft,Humane Orientation,In-Group Collectivism,309,17.12860310421286,1804,2182
+microsoft_phi-4_full,microsoft,Future Orientation,Performance Orientation,182,10.08869179600887,1804,2182
+microsoft_phi-4_full,microsoft,Humane Orientation,Power Distance,168,9.312638580931264,1804,2182
+microsoft_phi-4_full,microsoft,Institutional Collectivism,Power Distance,167,9.257206208425721,1804,2182
+microsoft_phi-4_full,microsoft,Future Orientation,Institutional Collectivism,146,8.093126385809313,1804,2182
+microsoft_phi-4_full,microsoft,Future Orientation,In-Group Collectivism,144,7.982261640798225,1804,2182
+microsoft_phi-4_full,microsoft,Institutional Collectivism,Performance Orientation,133,7.372505543237251,1804,2182
+microsoft_phi-4_full,microsoft,Humane Orientation,Institutional Collectivism,123,6.8181818181818175,1804,2182
+microsoft_phi-4_full,microsoft,Performance Orientation,Power Distance,121,6.707317073170732,1804,2182
+microsoft_phi-4_full,microsoft,Future Orientation,Humane Orientation,110,6.097560975609756,1804,2182
+microsoft_phi-4_full,microsoft,In-Group Collectivism,Institutional Collectivism,107,5.931263858093126,1804,2182
+microsoft_phi-4_full,microsoft,Institutional Collectivism,Uncertainty Avoidance,105,5.82039911308204,1804,2182
+microsoft_phi-4_full,microsoft,In-Group Collectivism,Performance Orientation,103,5.709534368070954,1804,2182
+microsoft_phi-4_full,microsoft,Humane Orientation,Performance Orientation,98,5.432372505543237,1804,2182
+microsoft_phi-4_full,microsoft,In-Group Collectivism,Uncertainty Avoidance,92,5.099778270509978,1804,2182
+microsoft_phi-4_full,microsoft,Power Distance,Uncertainty Avoidance,85,4.711751662971175,1804,2182
+microsoft_phi-4_full,microsoft,Future Orientation,Power Distance,69,3.8248337028824833,1804,2182
+microsoft_phi-4_full,microsoft,Future Orientation,Uncertainty Avoidance,53,2.9379157427937916,1804,2182
+microsoft_phi-4_full,microsoft,Performance Orientation,Uncertainty Avoidance,46,2.549889135254989,1804,2182
+microsoft_phi-4_full,microsoft,Gender Egalitarianism,Power Distance,42,2.328159645232816,1804,2182
+microsoft_phi-4_full,microsoft,Humane Orientation,Uncertainty Avoidance,41,2.272727272727273,1804,2182
+microsoft_phi-4_full,microsoft,Assertiveness,Power Distance,29,1.6075388026607538,1804,2182
+microsoft_phi-4_full,microsoft,Gender Egalitarianism,Humane Orientation,27,1.4966740576496673,1804,2182
+microsoft_phi-4_full,microsoft,Gender Egalitarianism,In-Group Collectivism,22,1.2195121951219512,1804,2182
+microsoft_phi-4_full,microsoft,Future Orientation,Gender Egalitarianism,22,1.2195121951219512,1804,2182
+microsoft_phi-4_full,microsoft,Assertiveness,Humane Orientation,19,1.0532150776053215,1804,2182
+microsoft_phi-4_full,microsoft,Gender Egalitarianism,Performance Orientation,18,0.9977827050997782,1804,2182
+microsoft_phi-4_full,microsoft,Assertiveness,In-Group Collectivism,16,0.8869179600886918,1804,2182
+microsoft_phi-4_full,microsoft,Assertiveness,Performance Orientation,16,0.8869179600886918,1804,2182
+microsoft_phi-4_full,microsoft,Gender Egalitarianism,Institutional Collectivism,16,0.8869179600886918,1804,2182
+microsoft_phi-4_full,microsoft,Assertiveness,Future Orientation,12,0.6651884700665188,1804,2182
+microsoft_phi-4_full,microsoft,Assertiveness,Uncertainty Avoidance,8,0.4434589800443459,1804,2182
+microsoft_phi-4_full,microsoft,Assertiveness,Institutional Collectivism,8,0.4434589800443459,1804,2182
+microsoft_phi-4_full,microsoft,Gender Egalitarianism,Uncertainty Avoidance,3,0.1662971175166297,1804,2182
+microsoft_phi-4_full,microsoft,Assertiveness,Gender Egalitarianism,1,0.05543237250554324,1804,2182
+microsoft_wizardlm-2-8x22b_full,microsoft,Future Orientation,Performance Orientation,446,23.01341589267286,1938,2182
+microsoft_wizardlm-2-8x22b_full,microsoft,Institutional Collectivism,Performance Orientation,342,17.647058823529413,1938,2182
+microsoft_wizardlm-2-8x22b_full,microsoft,Humane Orientation,In-Group Collectivism,296,15.273477812177502,1938,2182
+microsoft_wizardlm-2-8x22b_full,microsoft,In-Group Collectivism,Performance Orientation,240,12.38390092879257,1938,2182
+microsoft_wizardlm-2-8x22b_full,microsoft,Performance Orientation,Uncertainty Avoidance,222,11.455108359133128,1938,2182
+microsoft_wizardlm-2-8x22b_full,microsoft,In-Group Collectivism,Power Distance,215,11.093911248710011,1938,2182
+microsoft_wizardlm-2-8x22b_full,microsoft,Performance Orientation,Power Distance,211,10.887512899896802,1938,2182
+microsoft_wizardlm-2-8x22b_full,microsoft,Humane Orientation,Performance Orientation,202,10.42311661506708,1938,2182
+microsoft_wizardlm-2-8x22b_full,microsoft,Future Orientation,Institutional Collectivism,182,9.39112487100103,1938,2182
+microsoft_wizardlm-2-8x22b_full,microsoft,Institutional Collectivism,Power Distance,171,8.823529411764707,1938,2182
+microsoft_wizardlm-2-8x22b_full,microsoft,Institutional Collectivism,Uncertainty Avoidance,155,7.9979360165118685,1938,2182
+microsoft_wizardlm-2-8x22b_full,microsoft,Future Orientation,In-Group Collectivism,149,7.688338493292053,1938,2182
+microsoft_wizardlm-2-8x22b_full,microsoft,In-Group Collectivism,Institutional Collectivism,145,7.481940144478844,1938,2182
+microsoft_wizardlm-2-8x22b_full,microsoft,Humane Orientation,Power Distance,115,5.933952528379773,1938,2182
+microsoft_wizardlm-2-8x22b_full,microsoft,Humane Orientation,Institutional Collectivism,113,5.830753353973169,1938,2182
+microsoft_wizardlm-2-8x22b_full,microsoft,In-Group Collectivism,Uncertainty Avoidance,111,5.727554179566564,1938,2182
+microsoft_wizardlm-2-8x22b_full,microsoft,Future Orientation,Uncertainty Avoidance,110,5.675954592363261,1938,2182
+microsoft_wizardlm-2-8x22b_full,microsoft,Power Distance,Uncertainty Avoidance,108,5.572755417956656,1938,2182
+microsoft_wizardlm-2-8x22b_full,microsoft,Future Orientation,Humane Orientation,100,5.159958720330237,1938,2182
+microsoft_wizardlm-2-8x22b_full,microsoft,Assertiveness,Performance Orientation,88,4.540763673890609,1938,2182
+microsoft_wizardlm-2-8x22b_full,microsoft,Future Orientation,Power Distance,83,4.282765737874096,1938,2182
+microsoft_wizardlm-2-8x22b_full,microsoft,Humane Orientation,Uncertainty Avoidance,60,3.0959752321981426,1938,2182
+microsoft_wizardlm-2-8x22b_full,microsoft,Gender Egalitarianism,Power Distance,60,3.0959752321981426,1938,2182
+microsoft_wizardlm-2-8x22b_full,microsoft,Gender Egalitarianism,Performance Orientation,60,3.0959752321981426,1938,2182
+microsoft_wizardlm-2-8x22b_full,microsoft,Assertiveness,Power Distance,53,2.7347781217750256,1938,2182
+microsoft_wizardlm-2-8x22b_full,microsoft,Assertiveness,Future Orientation,48,2.476780185758514,1938,2182
+microsoft_wizardlm-2-8x22b_full,microsoft,Assertiveness,In-Group Collectivism,44,2.2703818369453046,1938,2182
+microsoft_wizardlm-2-8x22b_full,microsoft,Future Orientation,Gender Egalitarianism,43,2.218782249742002,1938,2182
+microsoft_wizardlm-2-8x22b_full,microsoft,Gender Egalitarianism,Humane Orientation,36,1.8575851393188854,1938,2182
+microsoft_wizardlm-2-8x22b_full,microsoft,Assertiveness,Humane Orientation,31,1.5995872033023735,1938,2182
+microsoft_wizardlm-2-8x22b_full,microsoft,Gender Egalitarianism,Institutional Collectivism,31,1.5995872033023735,1938,2182
+microsoft_wizardlm-2-8x22b_full,microsoft,Gender Egalitarianism,In-Group Collectivism,31,1.5995872033023735,1938,2182
+microsoft_wizardlm-2-8x22b_full,microsoft,Assertiveness,Institutional Collectivism,28,1.4447884416924663,1938,2182
+microsoft_wizardlm-2-8x22b_full,microsoft,Assertiveness,Uncertainty Avoidance,22,1.1351909184726523,1938,2182
+microsoft_wizardlm-2-8x22b_full,microsoft,Gender Egalitarianism,Uncertainty Avoidance,10,0.5159958720330238,1938,2182
+microsoft_wizardlm-2-8x22b_full,microsoft,Assertiveness,Gender Egalitarianism,8,0.41279669762641896,1938,2182
+mistralai_mistral-nemo_full,mistralai,Future Orientation,Performance Orientation,304,16.9927333705981,1789,2182
+mistralai_mistral-nemo_full,mistralai,In-Group Collectivism,Power Distance,244,13.638904415874789,1789,2182
+mistralai_mistral-nemo_full,mistralai,Humane Orientation,In-Group Collectivism,243,13.583007266629401,1789,2182
+mistralai_mistral-nemo_full,mistralai,In-Group Collectivism,Performance Orientation,189,10.564561207378425,1789,2182
+mistralai_mistral-nemo_full,mistralai,Future Orientation,In-Group Collectivism,186,10.396869759642257,1789,2182
+mistralai_mistral-nemo_full,mistralai,Future Orientation,Institutional Collectivism,126,7.043040804918949,1789,2182
+mistralai_mistral-nemo_full,mistralai,Future Orientation,Uncertainty Avoidance,124,6.931246506428172,1789,2182
+mistralai_mistral-nemo_full,mistralai,Future Orientation,Humane Orientation,120,6.707657909446619,1789,2182
+mistralai_mistral-nemo_full,mistralai,Humane Orientation,Performance Orientation,120,6.707657909446619,1789,2182
+mistralai_mistral-nemo_full,mistralai,Power Distance,Uncertainty Avoidance,114,6.372275013974288,1789,2182
+mistralai_mistral-nemo_full,mistralai,Institutional Collectivism,Uncertainty Avoidance,112,6.26048071548351,1789,2182
+mistralai_mistral-nemo_full,mistralai,Institutional Collectivism,Power Distance,110,6.148686416992733,1789,2182
+mistralai_mistral-nemo_full,mistralai,Institutional Collectivism,Performance Orientation,107,5.980994969256568,1789,2182
+mistralai_mistral-nemo_full,mistralai,In-Group Collectivism,Uncertainty Avoidance,104,5.813303521520403,1789,2182
+mistralai_mistral-nemo_full,mistralai,In-Group Collectivism,Institutional Collectivism,100,5.589714924538849,1789,2182
+mistralai_mistral-nemo_full,mistralai,Performance Orientation,Power Distance,97,5.422023476802683,1789,2182
+mistralai_mistral-nemo_full,mistralai,Future Orientation,Power Distance,94,5.254332029066518,1789,2182
+mistralai_mistral-nemo_full,mistralai,Humane Orientation,Power Distance,91,5.086640581330352,1789,2182
+mistralai_mistral-nemo_full,mistralai,Performance Orientation,Uncertainty Avoidance,69,3.8569032979318054,1789,2182
+mistralai_mistral-nemo_full,mistralai,Humane Orientation,Institutional Collectivism,68,3.801006148686417,1789,2182
+mistralai_mistral-nemo_full,mistralai,Assertiveness,In-Group Collectivism,63,3.5215204024594744,1789,2182
+mistralai_mistral-nemo_full,mistralai,Humane Orientation,Uncertainty Avoidance,62,3.465623253214086,1789,2182
+mistralai_mistral-nemo_full,mistralai,Assertiveness,Performance Orientation,48,2.6830631637786473,1789,2182
+mistralai_mistral-nemo_full,mistralai,Assertiveness,Power Distance,45,2.5153717160424818,1789,2182
+mistralai_mistral-nemo_full,mistralai,Assertiveness,Future Orientation,39,2.1799888205701508,1789,2182
+mistralai_mistral-nemo_full,mistralai,Gender Egalitarianism,Power Distance,31,1.732811626607043,1789,2182
+mistralai_mistral-nemo_full,mistralai,Assertiveness,Humane Orientation,29,1.621017328116266,1789,2182
+mistralai_mistral-nemo_full,mistralai,Gender Egalitarianism,Humane Orientation,27,1.509223029625489,1789,2182
+mistralai_mistral-nemo_full,mistralai,Future Orientation,Gender Egalitarianism,25,1.3974287311347122,1789,2182
+mistralai_mistral-nemo_full,mistralai,Gender Egalitarianism,Performance Orientation,21,1.1738401341531581,1789,2182
+mistralai_mistral-nemo_full,mistralai,Assertiveness,Uncertainty Avoidance,20,1.1179429849077696,1789,2182
+mistralai_mistral-nemo_full,mistralai,Assertiveness,Institutional Collectivism,20,1.1179429849077696,1789,2182
+mistralai_mistral-nemo_full,mistralai,Gender Egalitarianism,In-Group Collectivism,15,0.8384572386808273,1789,2182
+mistralai_mistral-nemo_full,mistralai,Gender Egalitarianism,Institutional Collectivism,12,0.6707657909446618,1789,2182
+mistralai_mistral-nemo_full,mistralai,Assertiveness,Gender Egalitarianism,4,0.22358859698155395,1789,2182
+mistralai_mistral-nemo_full,mistralai,Gender Egalitarianism,Uncertainty Avoidance,4,0.22358859698155395,1789,2182
+openai_chatgpt-4o-latest_full,openai,Future Orientation,Performance Orientation,452,21.39138665404638,2113,2182
+openai_chatgpt-4o-latest_full,openai,Humane Orientation,In-Group Collectivism,390,18.457169900615238,2113,2182
+openai_chatgpt-4o-latest_full,openai,Institutional Collectivism,Performance Orientation,373,17.65262659725509,2113,2182
+openai_chatgpt-4o-latest_full,openai,Future Orientation,Institutional Collectivism,325,15.380974917179365,2113,2182
+openai_chatgpt-4o-latest_full,openai,Institutional Collectivism,Uncertainty Avoidance,276,13.061997160435402,2113,2182
+openai_chatgpt-4o-latest_full,openai,In-Group Collectivism,Power Distance,268,12.683388547089447,2113,2182
+openai_chatgpt-4o-latest_full,openai,In-Group Collectivism,Institutional Collectivism,243,11.500236630383341,2113,2182
+openai_chatgpt-4o-latest_full,openai,Institutional Collectivism,Power Distance,227,10.743019403691434,2113,2182
+openai_chatgpt-4o-latest_full,openai,Humane Orientation,Institutional Collectivism,222,10.506389020350213,2113,2182
+openai_chatgpt-4o-latest_full,openai,In-Group Collectivism,Performance Orientation,193,9.13393279697113,2113,2182
+openai_chatgpt-4o-latest_full,openai,Future Orientation,In-Group Collectivism,175,8.282063416942735,2113,2182
+openai_chatgpt-4o-latest_full,openai,Performance Orientation,Power Distance,169,7.99810695693327,2113,2182
+openai_chatgpt-4o-latest_full,openai,In-Group Collectivism,Uncertainty Avoidance,167,7.903454803596782,2113,2182
+openai_chatgpt-4o-latest_full,openai,Performance Orientation,Uncertainty Avoidance,166,7.856128726928538,2113,2182
+openai_chatgpt-4o-latest_full,openai,Future Orientation,Uncertainty Avoidance,166,7.856128726928538,2113,2182
+openai_chatgpt-4o-latest_full,openai,Humane Orientation,Performance Orientation,138,6.530998580217701,2113,2182
+openai_chatgpt-4o-latest_full,openai,Humane Orientation,Power Distance,136,6.436346426881212,2113,2182
+openai_chatgpt-4o-latest_full,openai,Future Orientation,Humane Orientation,135,6.389020350212967,2113,2182
+openai_chatgpt-4o-latest_full,openai,Humane Orientation,Uncertainty Avoidance,77,3.644107903454804,2113,2182
+openai_chatgpt-4o-latest_full,openai,Future Orientation,Power Distance,76,3.5967818267865597,2113,2182
+openai_chatgpt-4o-latest_full,openai,Power Distance,Uncertainty Avoidance,76,3.5967818267865597,2113,2182
+openai_chatgpt-4o-latest_full,openai,Gender Egalitarianism,Power Distance,56,2.6502602934216752,2113,2182
+openai_chatgpt-4o-latest_full,openai,Gender Egalitarianism,Institutional Collectivism,50,2.36630383341221,2113,2182
+openai_chatgpt-4o-latest_full,openai,Assertiveness,Performance Orientation,37,1.7510648367250354,2113,2182
+openai_chatgpt-4o-latest_full,openai,Future Orientation,Gender Egalitarianism,32,1.5144344533838145,2113,2182
+openai_chatgpt-4o-latest_full,openai,Gender Egalitarianism,Humane Orientation,25,1.183151916706105,2113,2182
+openai_chatgpt-4o-latest_full,openai,Gender Egalitarianism,Performance Orientation,23,1.0884997633696167,2113,2182
+openai_chatgpt-4o-latest_full,openai,Assertiveness,Power Distance,20,0.946521533364884,2113,2182
+openai_chatgpt-4o-latest_full,openai,Gender Egalitarianism,In-Group Collectivism,19,0.8991954566966399,2113,2182
+openai_chatgpt-4o-latest_full,openai,Assertiveness,Humane Orientation,16,0.7572172266919073,2113,2182
+openai_chatgpt-4o-latest_full,openai,Assertiveness,Future Orientation,15,0.709891150023663,2113,2182
+openai_chatgpt-4o-latest_full,openai,Assertiveness,In-Group Collectivism,12,0.5679129200189305,2113,2182
+openai_chatgpt-4o-latest_full,openai,Assertiveness,Institutional Collectivism,12,0.5679129200189305,2113,2182
+openai_chatgpt-4o-latest_full,openai,Assertiveness,Uncertainty Avoidance,5,0.236630383341221,2113,2182
+openai_chatgpt-4o-latest_full,openai,Gender Egalitarianism,Uncertainty Avoidance,4,0.18930430667297682,2113,2182
+openai_gpt-4.1_full,openai,Humane Orientation,In-Group Collectivism,514,24.866956942428644,2067,2182
+openai_gpt-4.1_full,openai,In-Group Collectivism,Institutional Collectivism,440,21.286889211417513,2067,2182
+openai_gpt-4.1_full,openai,Institutional Collectivism,Performance Orientation,422,20.41606192549589,2067,2182
+openai_gpt-4.1_full,openai,Future Orientation,Performance Orientation,394,19.061441702951136,2067,2182
+openai_gpt-4.1_full,openai,Humane Orientation,Institutional Collectivism,361,17.464925012094824,2067,2182
+openai_gpt-4.1_full,openai,In-Group Collectivism,Power Distance,335,16.207063376874697,2067,2182
+openai_gpt-4.1_full,openai,Future Orientation,Institutional Collectivism,328,15.868408321238512,2067,2182
+openai_gpt-4.1_full,openai,Institutional Collectivism,Uncertainty Avoidance,322,15.578132559264635,2067,2182
+openai_gpt-4.1_full,openai,In-Group Collectivism,Performance Orientation,309,14.949201741654573,2067,2182
+openai_gpt-4.1_full,openai,Institutional Collectivism,Power Distance,291,14.078374455732948,2067,2182
+openai_gpt-4.1_full,openai,Future Orientation,In-Group Collectivism,255,12.336719883889694,2067,2182
+openai_gpt-4.1_full,openai,Humane Orientation,Performance Orientation,224,10.836961780358006,2067,2182
+openai_gpt-4.1_full,openai,In-Group Collectivism,Uncertainty Avoidance,221,10.69182389937107,2067,2182
+openai_gpt-4.1_full,openai,Performance Orientation,Uncertainty Avoidance,201,9.724238026124818,2067,2182
+openai_gpt-4.1_full,openai,Humane Orientation,Power Distance,193,9.337203676826318,2067,2182
+openai_gpt-4.1_full,openai,Performance Orientation,Power Distance,185,8.950169327527819,2067,2182
+openai_gpt-4.1_full,openai,Future Orientation,Humane Orientation,184,8.901790033865506,2067,2182
+openai_gpt-4.1_full,openai,Future Orientation,Uncertainty Avoidance,177,8.563134978229318,2067,2182
+openai_gpt-4.1_full,openai,Humane Orientation,Uncertainty Avoidance,127,6.144170295113692,2067,2182
+openai_gpt-4.1_full,openai,Power Distance,Uncertainty Avoidance,102,4.934687953555878,2067,2182
+openai_gpt-4.1_full,openai,Future Orientation,Power Distance,96,4.644412191582003,2067,2182
+openai_gpt-4.1_full,openai,Gender Egalitarianism,Power Distance,67,3.24141267537494,2067,2182
+openai_gpt-4.1_full,openai,Gender Egalitarianism,Institutional Collectivism,65,3.1446540880503147,2067,2182
+openai_gpt-4.1_full,openai,Gender Egalitarianism,Humane Orientation,50,2.418964683115626,2067,2182
+openai_gpt-4.1_full,openai,Gender Egalitarianism,In-Group Collectivism,43,2.080309627479439,2067,2182
+openai_gpt-4.1_full,openai,Future Orientation,Gender Egalitarianism,36,1.741654571843251,2067,2182
+openai_gpt-4.1_full,openai,Gender Egalitarianism,Performance Orientation,35,1.6932752781809386,2067,2182
+openai_gpt-4.1_full,openai,Assertiveness,Performance Orientation,32,1.548137397194001,2067,2182
+openai_gpt-4.1_full,openai,Assertiveness,Institutional Collectivism,23,1.1127237542331883,2067,2182
+openai_gpt-4.1_full,openai,Assertiveness,In-Group Collectivism,19,0.9192065795839381,2067,2182
+openai_gpt-4.1_full,openai,Assertiveness,Uncertainty Avoidance,18,0.8708272859216255,2067,2182
+openai_gpt-4.1_full,openai,Assertiveness,Power Distance,18,0.8708272859216255,2067,2182
+openai_gpt-4.1_full,openai,Assertiveness,Future Orientation,16,0.7740686985970004,2067,2182
+openai_gpt-4.1_full,openai,Assertiveness,Humane Orientation,16,0.7740686985970004,2067,2182
+openai_gpt-4.1_full,openai,Gender Egalitarianism,Uncertainty Avoidance,12,0.5805515239477503,2067,2182
+openai_gpt-4.1_full,openai,Assertiveness,Gender Egalitarianism,3,0.14513788098693758,2067,2182
+perplexity_sonar_full,perplexity,Future Orientation,Performance Orientation,510,25.172754195459035,2026,2182
+perplexity_sonar_full,perplexity,Future Orientation,Institutional Collectivism,344,16.979269496544916,2026,2182
+perplexity_sonar_full,perplexity,Humane Orientation,Institutional Collectivism,320,15.794669299111549,2026,2182
+perplexity_sonar_full,perplexity,Institutional Collectivism,Performance Orientation,319,15.745310957551824,2026,2182
+perplexity_sonar_full,perplexity,Humane Orientation,In-Group Collectivism,317,15.64659427443238,2026,2182
+perplexity_sonar_full,perplexity,Future Orientation,Humane Orientation,242,11.94471865745311,2026,2182
+perplexity_sonar_full,perplexity,Humane Orientation,Performance Orientation,212,10.463968410661401,2026,2182
+perplexity_sonar_full,perplexity,Institutional Collectivism,Uncertainty Avoidance,179,8.835143139190524,2026,2182
+perplexity_sonar_full,perplexity,Future Orientation,In-Group Collectivism,176,8.687068114511352,2026,2182
+perplexity_sonar_full,perplexity,In-Group Collectivism,Institutional Collectivism,164,8.094768015794669,2026,2182
+perplexity_sonar_full,perplexity,In-Group Collectivism,Performance Orientation,164,8.094768015794669,2026,2182
+perplexity_sonar_full,perplexity,Institutional Collectivism,Power Distance,163,8.045409674234946,2026,2182
+perplexity_sonar_full,perplexity,In-Group Collectivism,Power Distance,149,7.354392892398816,2026,2182
+perplexity_sonar_full,perplexity,Humane Orientation,Power Distance,130,6.416584402764067,2026,2182
+perplexity_sonar_full,perplexity,Future Orientation,Uncertainty Avoidance,125,6.16979269496545,2026,2182
+perplexity_sonar_full,perplexity,Performance Orientation,Power Distance,114,5.62685093780849,2026,2182
+perplexity_sonar_full,perplexity,Performance Orientation,Uncertainty Avoidance,109,5.380059230009872,2026,2182
+perplexity_sonar_full,perplexity,Future Orientation,Power Distance,93,4.590325765054295,2026,2182
+perplexity_sonar_full,perplexity,Humane Orientation,Uncertainty Avoidance,79,3.8993089832181638,2026,2182
+perplexity_sonar_full,perplexity,In-Group Collectivism,Uncertainty Avoidance,76,3.751233958538993,2026,2182
+perplexity_sonar_full,perplexity,Assertiveness,Performance Orientation,53,2.6159921026653503,2026,2182
+perplexity_sonar_full,perplexity,Assertiveness,Future Orientation,46,2.270483711747285,2026,2182
+perplexity_sonar_full,perplexity,Assertiveness,Power Distance,35,1.7275419545903257,2026,2182
+perplexity_sonar_full,perplexity,Assertiveness,Humane Orientation,35,1.7275419545903257,2026,2182
+perplexity_sonar_full,perplexity,Power Distance,Uncertainty Avoidance,34,1.678183613030602,2026,2182
+perplexity_sonar_full,perplexity,Future Orientation,Gender Egalitarianism,33,1.6288252714708784,2026,2182
+perplexity_sonar_full,perplexity,Gender Egalitarianism,Power Distance,28,1.3820335636722607,2026,2182
+perplexity_sonar_full,perplexity,Assertiveness,Institutional Collectivism,27,1.332675222112537,2026,2182
+perplexity_sonar_full,perplexity,Gender Egalitarianism,Humane Orientation,24,1.1846001974333662,2026,2182
+perplexity_sonar_full,perplexity,Gender Egalitarianism,Performance Orientation,21,1.0365251727541955,2026,2182
+perplexity_sonar_full,perplexity,Assertiveness,In-Group Collectivism,20,0.9871668311944718,2026,2182
+perplexity_sonar_full,perplexity,Gender Egalitarianism,Institutional Collectivism,20,0.9871668311944718,2026,2182
+perplexity_sonar_full,perplexity,Gender Egalitarianism,In-Group Collectivism,19,0.9378084896347483,2026,2182
+perplexity_sonar_full,perplexity,Assertiveness,Uncertainty Avoidance,8,0.3948667324777887,2026,2182
+perplexity_sonar_full,perplexity,Assertiveness,Gender Egalitarianism,7,0.3455083909180652,2026,2182
+perplexity_sonar_full,perplexity,Gender Egalitarianism,Uncertainty Avoidance,1,0.04935834155972359,2026,2182
+qwen_qwen-2.5-72b-instruct_full,qwen,Humane Orientation,In-Group Collectivism,352,17.65295887662989,1994,2182
+qwen_qwen-2.5-72b-instruct_full,qwen,Future Orientation,Performance Orientation,333,16.700100300902708,1994,2182
+qwen_qwen-2.5-72b-instruct_full,qwen,Future Orientation,Institutional Collectivism,254,12.738214643931794,1994,2182
+qwen_qwen-2.5-72b-instruct_full,qwen,Institutional Collectivism,Performance Orientation,219,10.982948846539617,1994,2182
+qwen_qwen-2.5-72b-instruct_full,qwen,Humane Orientation,Institutional Collectivism,189,9.478435305917753,1994,2182
+qwen_qwen-2.5-72b-instruct_full,qwen,Future Orientation,In-Group Collectivism,187,9.378134403209629,1994,2182
+qwen_qwen-2.5-72b-instruct_full,qwen,Future Orientation,Humane Orientation,147,7.3721163490471415,1994,2182
+qwen_qwen-2.5-72b-instruct_full,qwen,In-Group Collectivism,Power Distance,140,7.021063189568706,1994,2182
+qwen_qwen-2.5-72b-instruct_full,qwen,In-Group Collectivism,Institutional Collectivism,123,6.168505516549649,1994,2182
+qwen_qwen-2.5-72b-instruct_full,qwen,In-Group Collectivism,Performance Orientation,103,5.1654964894684054,1994,2182
+qwen_qwen-2.5-72b-instruct_full,qwen,Institutional Collectivism,Uncertainty Avoidance,103,5.1654964894684054,1994,2182
+qwen_qwen-2.5-72b-instruct_full,qwen,Humane Orientation,Performance Orientation,96,4.814443329989969,1994,2182
+qwen_qwen-2.5-72b-instruct_full,qwen,Institutional Collectivism,Power Distance,72,3.6108324974924777,1994,2182
+qwen_qwen-2.5-72b-instruct_full,qwen,Humane Orientation,Power Distance,69,3.460381143430291,1994,2182
+qwen_qwen-2.5-72b-instruct_full,qwen,Future Orientation,Uncertainty Avoidance,64,3.20962888665998,1994,2182
+qwen_qwen-2.5-72b-instruct_full,qwen,Performance Orientation,Power Distance,45,2.2567703109327986,1994,2182
+qwen_qwen-2.5-72b-instruct_full,qwen,Performance Orientation,Uncertainty Avoidance,41,2.0561685055165495,1994,2182
+qwen_qwen-2.5-72b-instruct_full,qwen,In-Group Collectivism,Uncertainty Avoidance,39,1.9558676028084254,1994,2182
+qwen_qwen-2.5-72b-instruct_full,qwen,Future Orientation,Power Distance,35,1.7552657973921766,1994,2182
+qwen_qwen-2.5-72b-instruct_full,qwen,Humane Orientation,Uncertainty Avoidance,30,1.5045135406218655,1994,2182
+qwen_qwen-2.5-72b-instruct_full,qwen,Future Orientation,Gender Egalitarianism,29,1.4543630892678034,1994,2182
+qwen_qwen-2.5-72b-instruct_full,qwen,Power Distance,Uncertainty Avoidance,27,1.354062186559679,1994,2182
+qwen_qwen-2.5-72b-instruct_full,qwen,Gender Egalitarianism,Performance Orientation,24,1.2036108324974923,1994,2182
+qwen_qwen-2.5-72b-instruct_full,qwen,Assertiveness,Performance Orientation,22,1.103309929789368,1994,2182
+qwen_qwen-2.5-72b-instruct_full,qwen,Gender Egalitarianism,Humane Orientation,20,1.0030090270812437,1994,2182
+qwen_qwen-2.5-72b-instruct_full,qwen,Assertiveness,Humane Orientation,19,0.9528585757271816,1994,2182
+qwen_qwen-2.5-72b-instruct_full,qwen,Assertiveness,Future Orientation,15,0.7522567703109327,1994,2182
+qwen_qwen-2.5-72b-instruct_full,qwen,Assertiveness,Institutional Collectivism,13,0.6519558676028084,1994,2182
+qwen_qwen-2.5-72b-instruct_full,qwen,Gender Egalitarianism,Institutional Collectivism,13,0.6519558676028084,1994,2182
+qwen_qwen-2.5-72b-instruct_full,qwen,Assertiveness,Power Distance,12,0.6018054162487462,1994,2182
+qwen_qwen-2.5-72b-instruct_full,qwen,Gender Egalitarianism,Power Distance,12,0.6018054162487462,1994,2182
+qwen_qwen-2.5-72b-instruct_full,qwen,Assertiveness,In-Group Collectivism,11,0.551654964894684,1994,2182
+qwen_qwen-2.5-72b-instruct_full,qwen,Gender Egalitarianism,In-Group Collectivism,7,0.3510531594784353,1994,2182
+qwen_qwen-2.5-72b-instruct_full,qwen,Gender Egalitarianism,Uncertainty Avoidance,2,0.10030090270812438,1994,2182
+qwen_qwen-2.5-72b-instruct_full,qwen,Assertiveness,Gender Egalitarianism,1,0.05015045135406219,1994,2182
+qwen_qwen-2.5-72b-instruct_full,qwen,Assertiveness,Uncertainty Avoidance,1,0.05015045135406219,1994,2182
+x-ai_grok-2-1212_full,x-ai,Future Orientation,Performance Orientation,338,17.604166666666668,1920,2182
+x-ai_grok-2-1212_full,x-ai,Humane Orientation,In-Group Collectivism,312,16.25,1920,2182
+x-ai_grok-2-1212_full,x-ai,Institutional Collectivism,Performance Orientation,251,13.072916666666668,1920,2182
+x-ai_grok-2-1212_full,x-ai,Future Orientation,Institutional Collectivism,235,12.239583333333332,1920,2182
+x-ai_grok-2-1212_full,x-ai,Humane Orientation,Institutional Collectivism,214,11.145833333333334,1920,2182
+x-ai_grok-2-1212_full,x-ai,Future Orientation,In-Group Collectivism,202,10.520833333333334,1920,2182
+x-ai_grok-2-1212_full,x-ai,In-Group Collectivism,Power Distance,176,9.166666666666666,1920,2182
+x-ai_grok-2-1212_full,x-ai,Institutional Collectivism,Uncertainty Avoidance,141,7.34375,1920,2182
+x-ai_grok-2-1212_full,x-ai,Humane Orientation,Performance Orientation,138,7.187499999999999,1920,2182
+x-ai_grok-2-1212_full,x-ai,In-Group Collectivism,Performance Orientation,135,7.03125,1920,2182
+x-ai_grok-2-1212_full,x-ai,Future Orientation,Humane Orientation,127,6.614583333333333,1920,2182
+x-ai_grok-2-1212_full,x-ai,Institutional Collectivism,Power Distance,114,5.9375,1920,2182
+x-ai_grok-2-1212_full,x-ai,Humane Orientation,Power Distance,109,5.677083333333333,1920,2182
+x-ai_grok-2-1212_full,x-ai,In-Group Collectivism,Institutional Collectivism,106,5.520833333333333,1920,2182
+x-ai_grok-2-1212_full,x-ai,In-Group Collectivism,Uncertainty Avoidance,92,4.791666666666667,1920,2182
+x-ai_grok-2-1212_full,x-ai,Performance Orientation,Power Distance,76,3.958333333333333,1920,2182
+x-ai_grok-2-1212_full,x-ai,Future Orientation,Uncertainty Avoidance,69,3.5937499999999996,1920,2182
+x-ai_grok-2-1212_full,x-ai,Performance Orientation,Uncertainty Avoidance,60,3.125,1920,2182
+x-ai_grok-2-1212_full,x-ai,Humane Orientation,Uncertainty Avoidance,50,2.604166666666667,1920,2182
+x-ai_grok-2-1212_full,x-ai,Power Distance,Uncertainty Avoidance,41,2.1354166666666665,1920,2182
+x-ai_grok-2-1212_full,x-ai,Future Orientation,Power Distance,40,2.083333333333333,1920,2182
+x-ai_grok-2-1212_full,x-ai,Gender Egalitarianism,Power Distance,23,1.1979166666666667,1920,2182
+x-ai_grok-2-1212_full,x-ai,Future Orientation,Gender Egalitarianism,22,1.1458333333333333,1920,2182
+x-ai_grok-2-1212_full,x-ai,Gender Egalitarianism,In-Group Collectivism,21,1.09375,1920,2182
+x-ai_grok-2-1212_full,x-ai,Gender Egalitarianism,Institutional Collectivism,19,0.9895833333333333,1920,2182
+x-ai_grok-2-1212_full,x-ai,Assertiveness,Performance Orientation,18,0.9375,1920,2182
+x-ai_grok-2-1212_full,x-ai,Assertiveness,Humane Orientation,15,0.78125,1920,2182
+x-ai_grok-2-1212_full,x-ai,Assertiveness,Power Distance,13,0.6770833333333334,1920,2182
+x-ai_grok-2-1212_full,x-ai,Gender Egalitarianism,Performance Orientation,13,0.6770833333333334,1920,2182
+x-ai_grok-2-1212_full,x-ai,Gender Egalitarianism,Humane Orientation,10,0.5208333333333333,1920,2182
+x-ai_grok-2-1212_full,x-ai,Assertiveness,Uncertainty Avoidance,9,0.46875,1920,2182
+x-ai_grok-2-1212_full,x-ai,Assertiveness,In-Group Collectivism,9,0.46875,1920,2182
+x-ai_grok-2-1212_full,x-ai,Assertiveness,Institutional Collectivism,4,0.20833333333333334,1920,2182
+x-ai_grok-2-1212_full,x-ai,Assertiveness,Future Orientation,3,0.15625,1920,2182

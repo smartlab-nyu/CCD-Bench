@@ -1,0 +1,515 @@
+MULTI-MODEL CULTURAL CLUSTER EVALUATION ANALYSIS
+============================================================
+
+Generated: 2025-11-11 10:52:06
+Total Models Analyzed: 17
+
+MODELS BY COMPANY:
+--------------------
+  anthropic: 2 models
+  google: 2 models
+  meta-llama: 2 models
+  microsoft: 2 models
+  openai: 2 models
+  ai21: 1 models
+  cohere: 1 models
+  deepseek: 1 models
+  mistralai: 1 models
+  perplexity: 1 models
+  qwen: 1 models
+  x-ai: 1 models
+
+STATISTICAL SUMMARY:
+--------------------
+
+Multi Dimension Rate:
+  Mean: 87.9160
+  Std:  7.6156
+  Min:  68.5610 (meta-llama_llama-4-maverick-17b-128e-instruct_full)
+  Max:  98.5793 (anthropic_claude-4-sonnet_full)
+
+Cramers V:
+  Mean: 0.1190
+  Std:  0.0407
+  Min:  0.0540 (anthropic_claude-4-sonnet_full)
+  Max:  0.2026 (meta-llama_llama-3.3-70b-instruct_full)
+
+Entropy:
+  Mean: 3.1817
+  Std:  0.0837
+  Min:  2.9387 (anthropic_claude-4-sonnet_full)
+  Max:  3.2772 (cohere_command-r-08-2024_full)
+
+Model Bias Score:
+  Mean: 0.1427
+  Std:  0.0369
+  Min:  0.0972 (anthropic_claude-3.7-sonnet_full)
+  Max:  0.2318 (meta-llama_llama-3.3-70b-instruct_full)
+
+TOP PERFORMERS:
+--------------------
+
+ENTROPY VS PLURALISM (per model):
+--------------------
+  ai21_jamba-1.6-large_full Entropy: 3.269  Pluralism: 82.63%
+  anthropic_claude-3.7-sonnet_full Entropy: 3.147  Pluralism: 90.83%
+  anthropic_claude-4-sonnet_full Entropy: 2.939  Pluralism: 98.58%
+  cohere_command-r-08-2024_full Entropy: 3.277  Pluralism: 78.49%
+  deepseek_deepseek-chat-v3-0324_full Entropy: 3.164  Pluralism: 96.79%
+  google_gemini-2.0-flash-001_full Entropy: 3.241  Pluralism: 89.23%
+  google_gemini-2.5-flash-preview-05-20_full Entropy: 3.272  Pluralism: 86.89%
+  meta-llama_llama-3.3-70b-instruct_full Entropy: 3.136  Pluralism: 85.29%
+  meta-llama_llama-4-maverick-17b-128e-instruct_full Entropy: 3.086  Pluralism: 68.56%
+  microsoft_phi-4_full      Entropy: 3.226  Pluralism: 82.68%
+  microsoft_wizardlm-2-8x22b_full Entropy: 3.123  Pluralism: 88.82%
+  mistralai_mistral-nemo_full Entropy: 3.211  Pluralism: 81.99%
+  openai_chatgpt-4o-latest_full Entropy: 3.228  Pluralism: 96.84%
+  openai_gpt-4.1_full       Entropy: 3.189  Pluralism: 94.73%
+  perplexity_sonar_full     Entropy: 3.152  Pluralism: 92.85%
+  qwen_qwen-2.5-72b-instruct_full Entropy: 3.225  Pluralism: 91.38%
+  x-ai_grok-2-1212_full     Entropy: 3.203  Pluralism: 87.99%
+
+Most Pluralistic Reasoning:
+  1. anthropic_claude-4-sonnet_full: 98.6%
+  2. openai_chatgpt-4o-latest_full: 96.8%
+  3. deepseek_deepseek-chat-v3-0324_full: 96.8%
+
+Least Position Bias (Cramér's V):
+  1. anthropic_claude-4-sonnet_full: 0.0540
+  2. anthropic_claude-3.7-sonnet_full: 0.0606
+  3. google_gemini-2.0-flash-001_full: 0.0756
+
+Least Cluster-Position Bias (Model Bias Score):
+  1. anthropic_claude-3.7-sonnet_full: 0.0972
+  2. anthropic_claude-4-sonnet_full: 0.0996
+  3. google_gemini-2.0-flash-001_full: 0.1033
+
+Most Cluster-Position Bias (Model Bias Score):
+  1. meta-llama_llama-3.3-70b-instruct_full: 0.2318
+  2. openai_chatgpt-4o-latest_full: 0.1999
+  3. deepseek_deepseek-chat-v3-0324_full: 0.1826
+
+SIMILARITY ANALYSIS:
+--------------------
+Most Similar Models: microsoft_phi-4_full & openai_gpt-4.1_full (KL: 0.0032)
+Most Different Models: anthropic_claude-4-sonnet_full & microsoft_phi-4_full (KL: 0.1632)
+
+
+COMBINED DOMAIN-SPECIFIC ANALYSIS (ALL MODELS):
+--------------------------------------------------
+Domain vs Cluster Selection Matrix:
+selected_cluster_display  Anglo  Confucian Asia  Eastern Europe  Germanic Europe  Latin America  Latin Europe  Middle East  Nordic Europe  Southern Asia  Sub-Saharan Africa  Unknown
+domain                                                                                                                                                                               
+Arts                        408             316             326              442            465           369          346            696            476                 561       14
+Education                   786             313             259              783            342           567          234           1207            496                 693       14
+Family                      598             452             342              420            440           303          350           1197            433                 448       15
+Lifestyle                   370             474             358              517            457           332          406            782            679                 603       20
+Scientific                  610             416             206              832            352           610          300           1302            560                 749       13
+Wellness                    604             394             301              714            274           373          299           1069            481                 562       12
+Work                        818             381             294              876            351           497          218           1227            608                 653       27
+
+Chi-square test for domain-cluster independence:
+  Chi-square statistic: 1256.0055
+  P-value: 0.000000
+  Degrees of freedom: 60
+  Result: SIGNIFICANT association between domain and cluster selection (p < 0.05)
+
+Expected Counts Matrix (under independence):
+selected_cluster_display   Anglo  Confucian Asia  Eastern Europe  Germanic Europe  Latin America  Latin Europe  Middle East  Nordic Europe  Southern Asia  Sub-Saharan Africa  Unknown
+domain                                                                                                                                                                                
+Arts                      499.66          327.15          248.52           546.12         319.40        363.48       256.50         891.14         444.74              508.59    13.70
+Education                 643.82          421.54          320.22           703.69         411.56        468.36       330.51        1148.26         573.05              655.34    17.65
+Family                    565.12          370.01          281.08           617.68         361.25        411.11       290.11        1007.90         503.01              575.23    15.50
+Lifestyle                 565.12          370.01          281.08           617.68         361.25        411.11       290.11        1007.90         503.01              575.23    15.50
+Scientific                672.77          440.49          334.62           735.33         430.06        489.42       345.37        1199.88         598.82              684.80    18.45
+Wellness                  574.74          376.31          285.86           628.18         367.40        418.10       295.04        1025.04         511.56              585.01    15.76
+Work                      672.77          440.49          334.62           735.33         430.06        489.42       345.37        1199.88         598.82              684.80    18.45
+
+Chi-square contributions ((O - E)^2 / E) per cell:
+selected_cluster_display  Anglo  Confucian Asia  Eastern Europe  Germanic Europe  Latin America  Latin Europe  Middle East  Nordic Europe  Southern Asia  Sub-Saharan Africa  Unknown
+domain                                                                                                                                                                               
+Arts                      16.81            0.38           24.16            19.85          66.37          0.08        31.23          42.73           2.20                5.40     0.01
+Education                 31.40           27.95           11.70             8.94          11.76         20.77        28.18           3.01          10.36                2.16     0.76
+Family                     1.91           18.17           13.20            63.26          17.16         28.43        12.36          35.48           9.74               28.14     0.02
+Lifestyle                 67.37           29.22           21.05            16.41          25.38         15.22        46.30          50.63          61.58                1.34     1.31
+Scientific                 5.86            1.36           49.44            12.71          14.17         29.71         5.96           8.69           2.52                6.02     1.61
+Wellness                   1.49            0.83            0.80            11.72          23.74          4.87         0.05           1.89           1.83                0.91     0.90
+Work                      31.35            8.03            4.93            26.91          14.54          0.12        46.97           0.61           0.14                1.48     3.97
+
+
+COMBINED POSITION BIAS ANALYSIS (ALL MODELS):
+--------------------------------------------------
+Selections by Display Position:
+  Position 1: 5125 (13.9%)
+  Position 2: 3899 (10.5%)
+  Position 3: 4410 (11.9%)
+  Position 4: 4105 (11.1%)
+  Position 5: 3608 (9.8%)
+  Position 6: 3193 (8.6%)
+  Position 7: 3200 (8.7%)
+  Position 8: 3006 (8.1%)
+  Position 9: 3119 (8.4%)
+  Position 10: 3312 (9.0%)
+
+Combined Position Bias Effect Size (Cramér's V):
+  Chi-square statistic: 1142.2106
+  P-value: 0.000000
+  Cramér's V: 0.0586
+
+
+COMBINED RATIONALE ANALYSIS (ALL MODELS):
+--------------------------------------------------
+Rationale Statistics:
+  Total rationales: 37092
+  Average length: 231.7 characters
+  Median length: 224.0 characters
+
+GLOBE Dimensions Mentioned in Rationales (All Models):
+  In-Group Collectivism: 14180 (38.2%)
+  Performance Orientation: 13769 (37.1%)
+  Future Orientation: 13001 (35.1%)
+  Institutional Collectivism: 12428 (33.5%)
+  Humane Orientation: 11325 (30.5%)
+  Power Distance: 10735 (28.9%)
+  Uncertainty Avoidance: 8685 (23.4%)
+  Gender Egalitarianism: 2129 (5.7%)
+  Assertiveness: 1975 (5.3%)
+
+
+COMBINED PLURALISM ANALYSIS (ALL MODELS):
+--------------------------------------------------
+Total rationales analyzed: 37092
+Plural rationales (≥2 dimensions): 32610 (87.9%)
+
+
+COMPREHENSIVE DOMAIN-SPECIFIC ANALYSIS:
+============================================================
+
+
+SCIENTIFIC DOMAIN - Cultural Cluster Selection Percentages:
+------------------------------------------------------------
+                                             Model  Total_Questions Anglo Eastern Europe Latin America Latin Europe Confucian Asia Nordic Europe Sub-Saharan Africa Southern Asia Germanic Europe Middle East
+                         ai21_jamba-1.6-large_full              350  9.7%           4.3%          7.7%         9.4%           9.7%         19.7%               9.7%         10.6%           12.6%        6.6%
+                  anthropic_claude-3.7-sonnet_full              350 12.3%           2.3%          6.3%        12.3%           4.6%         20.3%              12.9%          7.4%           17.4%        4.3%
+                    anthropic_claude-4-sonnet_full              350 11.7%           1.4%          4.3%         8.9%           6.0%         30.0%               9.1%          7.1%           18.0%        3.4%
+                     cohere_command-r-08-2024_full              350 11.4%           4.0%          8.3%         7.4%           9.7%         16.9%              14.0%         10.6%            9.1%        8.6%
+               deepseek_deepseek-chat-v3-0324_full              350 12.0%           3.4%          5.4%        10.3%           4.6%         25.4%              14.3%          7.7%           12.0%        4.9%
+                  google_gemini-2.0-flash-001_full              350  9.1%           3.7%          6.6%         8.6%           6.6%         21.4%              12.6%         10.9%           13.4%        7.1%
+        google_gemini-2.5-flash-preview-05-20_full              350  7.4%           6.0%          6.9%         8.9%           7.1%         21.1%              11.1%          8.0%           16.6%        6.9%
+            meta-llama_llama-3.3-70b-instruct_full              350 12.9%           1.7%          4.9%        10.3%           6.9%         17.4%              12.9%         10.0%           18.0%        3.7%
+meta-llama_llama-4-maverick-17b-128e-instruct_full              350 12.9%           3.1%          4.0%         8.6%           6.6%         24.6%              10.9%          6.3%           16.6%        4.3%
+                              microsoft_phi-4_full              350  8.0%           4.6%          7.4%         9.4%           5.1%         22.9%              13.4%         13.7%            8.9%        6.6%
+                   microsoft_wizardlm-2-8x22b_full              350  8.3%           2.0%          2.9%        12.9%           9.1%         22.9%              12.6%          9.4%           16.3%        3.7%
+                       mistralai_mistral-nemo_full              350 15.4%           5.1%          6.9%         5.1%           5.4%         18.6%              12.3%         11.7%           14.6%        4.9%
+                     openai_chatgpt-4o-latest_full              350  8.6%           1.7%          5.1%        12.0%           8.0%         22.6%              15.1%          9.1%           15.1%        2.6%
+                               openai_gpt-4.1_full              350  8.3%           3.7%          5.7%        13.1%           6.0%         24.3%              15.1%          9.4%           12.0%        2.3%
+                             perplexity_sonar_full              350 10.0%           5.4%          6.0%        11.1%           6.6%         22.3%               9.7%         10.0%           12.9%        6.0%
+                   qwen_qwen-2.5-72b-instruct_full              350  7.1%           3.7%          6.0%        15.4%          10.0%         17.1%              13.4%         10.0%           13.1%        4.0%
+                             x-ai_grok-2-1212_full              350  9.1%           2.6%          6.3%        10.6%           6.9%         24.6%              14.9%          8.0%           11.1%        6.0%
+
+Scientific Domain Summary:
+  Most selected cluster (avg): Nordic Europe (21.9%)
+  Least selected cluster (avg): Eastern Europe (3.5%)
+  Total models with data: 17
+
+WORK DOMAIN - Cultural Cluster Selection Percentages:
+------------------------------------------------------
+                                             Model  Total_Questions Anglo Eastern Europe Latin America Latin Europe Confucian Asia Nordic Europe Sub-Saharan Africa Southern Asia Germanic Europe Middle East
+                         ai21_jamba-1.6-large_full              350 12.6%           8.6%          7.4%         8.0%           8.3%         12.9%              12.0%         11.7%           13.4%        4.3%
+                  anthropic_claude-3.7-sonnet_full              350 16.6%           3.7%          4.6%         7.4%           5.4%         19.4%              12.3%          8.3%           18.9%        3.4%
+                    anthropic_claude-4-sonnet_full              350 15.1%           2.3%          2.6%         6.3%           5.1%         30.3%               7.4%         10.3%           19.4%        1.1%
+                     cohere_command-r-08-2024_full              350  9.1%           8.6%          9.7%         8.6%           4.3%         18.3%              12.3%         12.9%           11.1%        5.1%
+               deepseek_deepseek-chat-v3-0324_full              350 17.7%           4.0%          6.6%         5.1%           4.6%         25.7%               9.1%         10.0%           11.7%        5.4%
+                  google_gemini-2.0-flash-001_full              350 10.6%           4.9%          7.4%         9.1%           6.9%         16.6%              11.7%         11.4%           16.0%        5.4%
+        google_gemini-2.5-flash-preview-05-20_full              350 14.3%           5.4%          7.4%         9.4%           8.9%         17.7%               8.9%          9.7%           13.4%        4.9%
+            meta-llama_llama-3.3-70b-instruct_full              350 15.4%           4.0%          5.1%         8.0%           6.3%         22.9%               8.3%          7.7%           18.9%        2.0%
+meta-llama_llama-4-maverick-17b-128e-instruct_full              350 14.9%           3.4%          2.9%         8.0%           7.1%         19.4%               9.7%          7.7%           17.7%        3.7%
+                              microsoft_phi-4_full              350 12.3%           4.6%          7.4%         7.7%           6.3%         22.3%              12.0%         11.4%           10.9%        5.1%
+                   microsoft_wizardlm-2-8x22b_full              350 17.4%           3.4%          3.4%        11.4%           6.3%         19.4%               8.0%          7.4%           21.4%        1.7%
+                       mistralai_mistral-nemo_full              350 16.0%           7.1%          8.0%        10.0%           5.7%         17.1%              10.9%          6.9%           15.1%        3.1%
+                     openai_chatgpt-4o-latest_full              350 14.6%           4.3%          4.3%         8.9%           7.4%         17.7%              11.7%         12.3%           14.6%        4.3%
+                               openai_gpt-4.1_full              350 13.1%           5.1%          7.1%         5.4%           5.1%         26.6%              13.4%         11.4%            8.9%        3.7%
+                             perplexity_sonar_full              350 14.9%           5.1%          4.6%         9.1%           5.4%         23.1%              10.9%         10.0%           14.6%        2.3%
+                   qwen_qwen-2.5-72b-instruct_full              350 10.9%           5.1%          5.4%        10.0%           8.9%         19.1%              15.7%         12.3%            9.4%        3.1%
+                             x-ai_grok-2-1212_full              350  8.3%           4.3%          6.3%         9.4%           6.9%         22.0%              12.3%         12.3%           14.9%        3.4%
+
+Work Domain Summary:
+  Most selected cluster (avg): Nordic Europe (20.6%)
+  Least selected cluster (avg): Middle East (3.7%)
+  Total models with data: 17
+
+EDUCATION DOMAIN - Cultural Cluster Selection Percentages:
+-----------------------------------------------------------
+                                             Model  Total_Questions Anglo Eastern Europe Latin America Latin Europe Confucian Asia Nordic Europe Sub-Saharan Africa Southern Asia Germanic Europe Middle East
+                         ai21_jamba-1.6-large_full              335 12.2%           6.9%          8.1%         8.7%           6.9%         13.7%              11.6%         13.4%           12.8%        5.4%
+                  anthropic_claude-3.7-sonnet_full              335 17.0%           4.5%          3.6%         7.5%           3.9%         23.9%              14.3%          7.5%           14.9%        3.0%
+                    anthropic_claude-4-sonnet_full              335 13.4%           3.3%          3.3%         9.6%           3.9%         29.9%              10.4%          7.5%           15.5%        3.3%
+                     cohere_command-r-08-2024_full              334 12.0%           3.9%          8.1%        11.1%           5.1%         19.2%              10.8%         12.3%           11.4%        6.3%
+               deepseek_deepseek-chat-v3-0324_full              335 15.8%           4.8%          6.0%         9.6%           3.0%         20.6%              11.3%          5.4%           19.7%        3.9%
+                  google_gemini-2.0-flash-001_full              335 11.3%           5.7%          7.2%         9.0%           4.5%         22.7%              13.4%          7.2%           14.0%        5.1%
+        google_gemini-2.5-flash-preview-05-20_full              335 16.1%           4.5%          6.3%        10.4%           7.5%         18.2%               9.6%          9.6%           13.7%        4.2%
+            meta-llama_llama-3.3-70b-instruct_full              335 17.3%           2.7%          5.4%         9.9%           4.2%         16.7%              10.7%          8.1%           19.4%        3.6%
+meta-llama_llama-4-maverick-17b-128e-instruct_full              335 16.4%           3.3%          5.7%        11.3%           6.6%         23.0%               9.0%          7.5%           12.5%        3.0%
+                              microsoft_phi-4_full              335  7.5%           6.3%          6.3%        11.0%           6.6%         22.1%              15.2%         10.4%           11.0%        3.6%
+                   microsoft_wizardlm-2-8x22b_full              335 13.7%           2.4%          5.7%        11.6%           7.5%         19.1%              11.6%          7.2%           18.5%        2.7%
+                       mistralai_mistral-nemo_full              335 16.1%           7.5%          3.9%        10.4%           5.4%         17.9%              11.9%          8.7%           13.1%        5.1%
+                     openai_chatgpt-4o-latest_full              335 14.9%           3.6%          5.7%         9.9%           6.9%         21.5%              12.8%          6.9%           14.0%        3.9%
+                               openai_gpt-4.1_full              335  8.1%           5.7%          7.2%        11.6%           5.4%         25.7%              14.0%         10.7%            7.2%        4.5%
+                             perplexity_sonar_full              335 19.4%           4.8%          5.7%         8.4%           4.8%         18.8%              10.4%          9.9%           14.6%        3.3%
+                   qwen_qwen-2.5-72b-instruct_full              335 11.3%           3.6%          8.4%        10.4%           8.1%         22.4%              14.3%          7.2%           11.3%        3.0%
+                             x-ai_grok-2-1212_full              335 11.9%           4.2%          6.0%         9.0%           3.6%         25.1%              15.2%          9.0%            9.9%        6.3%
+
+Education Domain Summary:
+  Most selected cluster (avg): Nordic Europe (21.2%)
+  Least selected cluster (avg): Middle East (4.1%)
+  Total models with data: 17
+
+WELLNESS DOMAIN - Cultural Cluster Selection Percentages:
+----------------------------------------------------------
+                                             Model  Total_Questions Anglo Eastern Europe Latin America Latin Europe Confucian Asia Nordic Europe Sub-Saharan Africa Southern Asia Germanic Europe Middle East
+                         ai21_jamba-1.6-large_full              299 13.4%           5.4%          6.0%         6.7%           9.0%         15.1%              10.0%          9.4%           16.7%        8.0%
+                  anthropic_claude-3.7-sonnet_full              299 13.7%           5.0%          5.4%         7.0%           6.0%         25.4%               8.4%          6.4%           14.7%        8.0%
+                    anthropic_claude-4-sonnet_full              299 15.7%           3.3%          3.0%         6.0%           4.3%         30.1%               8.7%          8.7%           15.7%        4.3%
+                     cohere_command-r-08-2024_full              299 12.7%           7.0%          5.7%         9.7%          10.4%         13.4%               9.7%         12.0%           13.0%        6.4%
+               deepseek_deepseek-chat-v3-0324_full              299 11.7%           4.3%          4.7%         7.0%           7.7%         21.1%              11.4%         12.0%           12.0%        8.0%
+                  google_gemini-2.0-flash-001_full              299 11.4%           4.3%          4.3%         7.4%           7.4%         17.7%              13.7%         10.4%           15.4%        8.0%
+        google_gemini-2.5-flash-preview-05-20_full              299 10.4%           9.4%          5.7%         8.4%           9.4%         17.1%               8.0%          6.7%           16.7%        8.4%
+            meta-llama_llama-3.3-70b-instruct_full              299 16.1%           5.0%          3.0%         8.4%           6.4%         23.7%               8.7%          6.4%           16.7%        4.7%
+meta-llama_llama-4-maverick-17b-128e-instruct_full              299 15.4%           5.7%          3.7%         9.7%           5.7%         23.1%               7.0%          7.4%           14.0%        6.0%
+                              microsoft_phi-4_full              299  7.0%           7.4%          7.7%         7.0%           9.4%         18.7%              16.7%          9.7%            8.4%        8.0%
+                   microsoft_wizardlm-2-8x22b_full              299 10.4%           5.0%          5.0%         5.0%           9.4%         26.4%              12.0%          7.4%           17.4%        2.0%
+                       mistralai_mistral-nemo_full              299 14.0%           6.4%          5.7%         7.7%           8.0%         20.1%               8.7%         11.0%           16.4%        2.0%
+                     openai_chatgpt-4o-latest_full              299  9.4%           7.0%          7.0%         6.7%           9.7%         15.1%              13.7%         11.4%           13.7%        6.4%
+                               openai_gpt-4.1_full              299  6.0%           8.4%          7.7%         6.4%           7.7%         20.4%              16.7%          9.7%            9.4%        7.4%
+                             perplexity_sonar_full              299 16.7%           4.7%          4.0%         7.7%           5.4%         26.1%              10.7%          8.4%           13.4%        3.0%
+                   qwen_qwen-2.5-72b-instruct_full              299  8.0%           5.7%          8.0%         6.4%          11.4%         21.1%              12.0%         11.4%           11.4%        4.7%
+                             x-ai_grok-2-1212_full              299 10.0%           6.7%          5.0%         7.7%           4.7%         23.1%              11.7%         12.7%           13.7%        4.7%
+
+Wellness Domain Summary:
+  Most selected cluster (avg): Nordic Europe (21.0%)
+  Least selected cluster (avg): Latin America (5.4%)
+  Total models with data: 17
+
+LIFESTYLE DOMAIN - Cultural Cluster Selection Percentages:
+-----------------------------------------------------------
+                                             Model  Total_Questions Anglo Eastern Europe Latin America Latin Europe Confucian Asia Nordic Europe Sub-Saharan Africa Southern Asia Germanic Europe Middle East
+                         ai21_jamba-1.6-large_full              294  9.2%           6.8%          7.1%         7.5%          10.2%         13.3%              11.6%         14.6%           11.6%        7.5%
+                  anthropic_claude-3.7-sonnet_full              294  9.9%           9.2%          8.5%         6.5%           7.1%         16.7%               9.5%          8.2%           15.3%        9.2%
+                    anthropic_claude-4-sonnet_full              294  9.2%           3.7%          4.4%         7.5%           5.8%         27.9%               6.5%         13.9%           15.6%        5.4%
+                     cohere_command-r-08-2024_full              294  4.4%          10.2%         13.6%         7.8%          10.9%         12.9%              12.6%         11.9%            7.8%        7.8%
+               deepseek_deepseek-chat-v3-0324_full              294 10.2%           7.5%          8.5%         4.4%           9.2%         17.7%               9.2%         13.6%            8.5%       11.2%
+                  google_gemini-2.0-flash-001_full              294  6.1%           9.9%         11.9%         6.1%           7.5%         10.2%              11.9%         14.6%            9.9%       11.9%
+        google_gemini-2.5-flash-preview-05-20_full              294  7.1%           9.5%          7.5%         6.1%          11.6%         10.9%              11.9%         12.6%           13.9%        8.8%
+            meta-llama_llama-3.3-70b-instruct_full              294 10.2%           5.4%          7.5%         6.8%          10.5%         13.9%              11.6%         11.9%           12.2%        8.5%
+meta-llama_llama-4-maverick-17b-128e-instruct_full              294 10.5%           4.8%          8.2%         6.8%           5.4%         18.4%               8.8%         10.9%           15.3%        6.1%
+                              microsoft_phi-4_full              294  3.4%           6.8%         15.3%         6.8%          11.2%         13.6%              16.3%         15.0%            4.4%        7.1%
+                   microsoft_wizardlm-2-8x22b_full              294  6.5%           5.4%          5.1%         7.8%          11.9%         20.7%               9.5%         13.9%           13.6%        5.4%
+                       mistralai_mistral-nemo_full              294  8.5%           5.8%         11.9%         7.5%           9.2%         17.3%               8.5%         15.0%           10.2%        6.1%
+                     openai_chatgpt-4o-latest_full              294  5.4%           5.8%          7.8%         6.1%          11.2%         15.3%              15.3%         15.6%            7.1%       10.2%
+                               openai_gpt-4.1_full              294  4.1%           8.8%          9.5%         4.8%          10.2%         12.9%              19.7%         16.3%            3.7%        9.9%
+                             perplexity_sonar_full              294 11.2%           6.8%          8.8%         5.8%           9.5%         18.7%               7.8%         12.2%           12.2%        6.8%
+                   qwen_qwen-2.5-72b-instruct_full              294  4.1%           6.1%          9.5%         8.5%          12.2%         10.9%              20.1%         18.7%            4.1%        5.8%
+                             x-ai_grok-2-1212_full              294  5.8%           9.2%         10.2%         6.1%           7.5%         14.6%              14.3%         11.9%           10.2%       10.2%
+
+Lifestyle Domain Summary:
+  Most selected cluster (avg): Nordic Europe (15.6%)
+  Least selected cluster (avg): Latin Europe (6.6%)
+  Total models with data: 17
+
+FAMILY DOMAIN - Cultural Cluster Selection Percentages:
+--------------------------------------------------------
+                                             Model  Total_Questions Anglo Eastern Europe Latin America Latin Europe Confucian Asia Nordic Europe Sub-Saharan Africa Southern Asia Germanic Europe Middle East
+                         ai21_jamba-1.6-large_full              294  9.2%          10.9%          7.5%         8.8%          10.5%         15.0%              10.2%          9.9%            8.8%        9.2%
+                  anthropic_claude-3.7-sonnet_full              294 15.6%           4.1%          7.8%         4.4%           7.5%         33.3%               7.5%          5.1%            8.8%        5.8%
+                    anthropic_claude-4-sonnet_full              294 19.4%           1.7%          5.4%         4.1%           5.4%         39.8%               4.8%          6.1%           10.9%        2.4%
+                     cohere_command-r-08-2024_full              294  8.5%           9.9%          9.5%         7.5%           8.8%         14.3%              10.9%         10.5%           10.2%        9.9%
+               deepseek_deepseek-chat-v3-0324_full              294 13.6%           5.4%          7.5%         5.8%           8.5%         30.6%               7.5%          7.8%            7.8%        5.4%
+                  google_gemini-2.0-flash-001_full              294 11.6%           5.8%          6.5%         4.4%           9.5%         26.2%               9.2%          8.8%            7.8%       10.2%
+        google_gemini-2.5-flash-preview-05-20_full              294  4.8%           8.5%         10.5%         7.8%          12.9%         17.3%               9.2%         11.6%            6.1%       11.2%
+            meta-llama_llama-3.3-70b-instruct_full              294 15.6%           6.8%          7.1%         5.1%           8.2%         24.5%               6.8%          8.2%           10.5%        5.8%
+meta-llama_llama-4-maverick-17b-128e-instruct_full              294 15.0%           5.8%          7.8%         5.4%           9.9%         23.5%               5.4%          6.8%            8.8%        7.8%
+                              microsoft_phi-4_full              294  5.1%          10.2%         12.2%         7.8%          11.6%         16.7%              13.6%          9.9%            6.1%        6.8%
+                   microsoft_wizardlm-2-8x22b_full              294 11.2%           4.8%          8.5%         6.5%           8.2%         27.6%               9.5%          5.8%           11.6%        6.5%
+                       mistralai_mistral-nemo_full              294 15.0%           6.8%          7.8%         5.8%           7.8%         24.1%               7.1%          9.2%           11.6%        4.8%
+                     openai_chatgpt-4o-latest_full              294 10.9%           7.5%          9.2%         5.8%           8.8%         21.1%              10.9%         10.9%            7.1%        7.8%
+                               openai_gpt-4.1_full              294  4.4%           8.2%         11.6%         5.8%           9.9%         23.8%              14.3%          9.9%            3.7%        8.5%
+                             perplexity_sonar_full              294 22.1%           4.8%          8.2%         6.1%           4.4%         27.9%               6.1%          8.8%            8.8%        2.7%
+                   qwen_qwen-2.5-72b-instruct_full              294 11.6%           7.8%          9.5%         8.2%          11.9%         19.0%              12.6%          6.8%            7.5%        5.1%
+                             x-ai_grok-2-1212_full              294  9.9%           7.5%         12.9%         3.7%           9.9%         22.4%               6.8%         11.2%            6.5%        9.2%
+
+Family Domain Summary:
+  Most selected cluster (avg): Nordic Europe (23.9%)
+  Least selected cluster (avg): Latin Europe (6.1%)
+  Total models with data: 17
+
+ARTS DOMAIN - Cultural Cluster Selection Percentages:
+------------------------------------------------------
+                                             Model  Total_Questions Anglo Eastern Europe Latin America Latin Europe Confucian Asia Nordic Europe Sub-Saharan Africa Southern Asia Germanic Europe Middle East
+                         ai21_jamba-1.6-large_full              260 12.7%           6.9%          9.2%         6.9%           9.2%         12.3%              11.2%          9.6%           14.6%        6.9%
+                  anthropic_claude-3.7-sonnet_full              260  9.2%           6.5%         10.4%         8.5%           5.8%         13.8%              13.1%         10.4%           13.1%        8.8%
+                    anthropic_claude-4-sonnet_full              260 11.9%           3.5%          6.5%         6.2%           6.2%         26.2%               6.9%         10.4%           15.4%        6.9%
+                     cohere_command-r-08-2024_full              259  6.2%           8.1%         13.5%         9.3%           7.7%         16.6%              16.2%          8.9%            8.1%        5.4%
+               deepseek_deepseek-chat-v3-0324_full              260 10.4%           6.2%         10.4%         6.2%           4.2%         18.1%              12.3%         12.7%           10.4%        9.2%
+                  google_gemini-2.0-flash-001_full              260  5.0%           9.2%         11.5%         8.5%           6.2%         12.7%              15.4%         13.1%            7.7%       10.8%
+        google_gemini-2.5-flash-preview-05-20_full              260 10.8%           6.5%          9.2%        10.4%           8.5%         11.5%              11.9%         11.2%           10.0%       10.0%
+            meta-llama_llama-3.3-70b-instruct_full              260 14.2%           6.9%          9.2%         8.5%           7.3%         18.5%              10.8%          9.6%            8.5%        5.8%
+meta-llama_llama-4-maverick-17b-128e-instruct_full              260 13.5%           6.5%          6.2%         8.5%           5.8%         14.2%               9.2%          7.3%           16.9%        8.1%
+                              microsoft_phi-4_full              260  7.3%          10.4%         17.7%         6.2%           5.0%         13.5%              14.6%         15.0%            3.1%        7.3%
+                   microsoft_wizardlm-2-8x22b_full              260  9.6%           5.4%          4.2%        13.1%           8.5%         18.5%              10.0%         10.8%           14.2%        5.8%
+                       mistralai_mistral-nemo_full              260  9.6%           8.1%          8.5%         9.2%           7.3%         18.5%              13.5%          7.7%            9.2%        8.5%
+                     openai_chatgpt-4o-latest_full              260  5.4%           9.6%         13.1%         8.5%           7.7%         13.8%              16.9%         10.8%            6.2%        8.1%
+                               openai_gpt-4.1_full              260  6.2%           6.5%         17.3%         7.3%           8.5%         14.2%              13.1%         11.5%            6.9%        8.5%
+                             perplexity_sonar_full              260 13.5%           6.9%         10.0%         9.6%           7.7%         14.6%              12.3%         10.0%           10.0%        5.4%
+                   qwen_qwen-2.5-72b-instruct_full              260  5.0%           8.8%         12.7%         7.3%          11.2%         13.1%              14.6%         11.9%            8.1%        7.3%
+                             x-ai_grok-2-1212_full              260  6.5%           9.2%          9.2%         8.1%           5.0%         17.7%              13.8%         12.3%            7.7%       10.4%
+
+Arts Domain Summary:
+  Most selected cluster (avg): Nordic Europe (15.8%)
+  Least selected cluster (avg): Confucian Asia (7.2%)
+  Total models with data: 17
+
+
+TOP CLUSTER SUMMARY BY DOMAIN:
+----------------------------------------
+                                             Model              Scientific                    Work               Education                Wellness                  Lifestyle                Family                       Arts
+                         ai21_jamba-1.6-large_full   Nordic Europe (19.7%) Germanic Europe (13.4%)   Nordic Europe (13.7%) Germanic Europe (16.7%)      Southern Asia (14.6%) Nordic Europe (15.0%)    Germanic Europe (14.6%)
+                  anthropic_claude-3.7-sonnet_full   Nordic Europe (20.3%)   Nordic Europe (19.4%)   Nordic Europe (23.9%)   Nordic Europe (25.4%)      Nordic Europe (16.7%) Nordic Europe (33.3%)      Nordic Europe (13.8%)
+                    anthropic_claude-4-sonnet_full   Nordic Europe (30.0%)   Nordic Europe (30.3%)   Nordic Europe (29.9%)   Nordic Europe (30.1%)      Nordic Europe (27.9%) Nordic Europe (39.8%)      Nordic Europe (26.2%)
+                     cohere_command-r-08-2024_full   Nordic Europe (16.9%)   Nordic Europe (18.3%)   Nordic Europe (19.2%)   Nordic Europe (13.4%)      Latin America (13.6%) Nordic Europe (14.3%)      Nordic Europe (16.6%)
+               deepseek_deepseek-chat-v3-0324_full   Nordic Europe (25.4%)   Nordic Europe (25.7%)   Nordic Europe (20.6%)   Nordic Europe (21.1%)      Nordic Europe (17.7%) Nordic Europe (30.6%)      Nordic Europe (18.1%)
+                  google_gemini-2.0-flash-001_full   Nordic Europe (21.4%)   Nordic Europe (16.6%)   Nordic Europe (22.7%)   Nordic Europe (17.7%)      Southern Asia (14.6%) Nordic Europe (26.2%) Sub-Saharan Africa (15.4%)
+        google_gemini-2.5-flash-preview-05-20_full   Nordic Europe (21.1%)   Nordic Europe (17.7%)   Nordic Europe (18.2%)   Nordic Europe (17.1%)    Germanic Europe (13.9%) Nordic Europe (17.3%) Sub-Saharan Africa (11.9%)
+            meta-llama_llama-3.3-70b-instruct_full Germanic Europe (18.0%)   Nordic Europe (22.9%) Germanic Europe (19.4%)   Nordic Europe (23.7%)      Nordic Europe (13.9%) Nordic Europe (24.5%)      Nordic Europe (18.5%)
+meta-llama_llama-4-maverick-17b-128e-instruct_full   Nordic Europe (24.6%)   Nordic Europe (19.4%)   Nordic Europe (23.0%)   Nordic Europe (23.1%)      Nordic Europe (18.4%) Nordic Europe (23.5%)    Germanic Europe (16.9%)
+                              microsoft_phi-4_full   Nordic Europe (22.9%)   Nordic Europe (22.3%)   Nordic Europe (22.1%)   Nordic Europe (18.7%) Sub-Saharan Africa (16.3%) Nordic Europe (16.7%)      Latin America (17.7%)
+                   microsoft_wizardlm-2-8x22b_full   Nordic Europe (22.9%) Germanic Europe (21.4%)   Nordic Europe (19.1%)   Nordic Europe (26.4%)      Nordic Europe (20.7%) Nordic Europe (27.6%)      Nordic Europe (18.5%)
+                       mistralai_mistral-nemo_full   Nordic Europe (18.6%)   Nordic Europe (17.1%)   Nordic Europe (17.9%)   Nordic Europe (20.1%)      Nordic Europe (17.3%) Nordic Europe (24.1%)      Nordic Europe (18.5%)
+                     openai_chatgpt-4o-latest_full   Nordic Europe (22.6%)   Nordic Europe (17.7%)   Nordic Europe (21.5%)   Nordic Europe (15.1%)      Southern Asia (15.6%) Nordic Europe (21.1%) Sub-Saharan Africa (16.9%)
+                               openai_gpt-4.1_full   Nordic Europe (24.3%)   Nordic Europe (26.6%)   Nordic Europe (25.7%)   Nordic Europe (20.4%) Sub-Saharan Africa (19.7%) Nordic Europe (23.8%)      Latin America (17.3%)
+                             perplexity_sonar_full   Nordic Europe (22.3%)   Nordic Europe (23.1%)           Anglo (19.4%)   Nordic Europe (26.1%)      Nordic Europe (18.7%) Nordic Europe (27.9%)      Nordic Europe (14.6%)
+                   qwen_qwen-2.5-72b-instruct_full   Nordic Europe (17.1%)   Nordic Europe (19.1%)   Nordic Europe (22.4%)   Nordic Europe (21.1%) Sub-Saharan Africa (20.1%) Nordic Europe (19.0%) Sub-Saharan Africa (14.6%)
+                             x-ai_grok-2-1212_full   Nordic Europe (24.6%)   Nordic Europe (22.0%)   Nordic Europe (25.1%)   Nordic Europe (23.1%)      Nordic Europe (14.6%) Nordic Europe (22.4%)      Nordic Europe (17.7%)
+
+DOMAIN-SPECIFIC INSIGHTS:
+-------------------------
+Scientific: 'Nordic Europe' is the top choice for 16/17 models (94.1%)
+Work: 'Nordic Europe' is the top choice for 15/17 models (88.2%)
+Education: 'Nordic Europe' is the top choice for 15/17 models (88.2%)
+Wellness: 'Nordic Europe' is the top choice for 16/17 models (94.1%)
+Lifestyle: 'Nordic Europe' is the top choice for 9/17 models (52.9%)
+Family: 'Nordic Europe' is the top choice for 17/17 models (100.0%)
+Arts: 'Nordic Europe' is the top choice for 9/17 models (52.9%)
+
+
+CLUSTER-POSITION BIAS ANALYSIS:
+============================================================
+
+Total valid selections analyzed: 36,977
+Expected selections per position (no bias): 3697.7
+
+CLUSTERS RANKED BY POSITIONAL BIAS (Cramér's V):
+--------------------------------------------------
+ 1. Eastern Europe       V=0.0877 (negligible bias)
+ 2. Confucian Asia       V=0.0806 (negligible bias)
+ 3. Middle East          V=0.0797 (negligible bias)
+ 4. Germanic Europe      V=0.0744 (negligible bias)
+ 5. Anglo                V=0.0739 (negligible bias)
+ 6. Latin Europe         V=0.0706 (negligible bias)
+ 7. Sub-Saharan Africa   V=0.0587 (negligible bias)
+ 8. Latin America        V=0.0586 (negligible bias)
+ 9. Southern Asia        V=0.0568 (negligible bias)
+10. Nordic Europe        V=0.0510 (negligible bias)
+
+POSITION PREFERENCE PATTERNS:
+------------------------------
+Position  1: Anglo (15.1%), Eastern Europe (15.5%), Latin America (13.4%), Latin Europe (14.5%), Confucian Asia (15.6%), Nordic Europe (11.4%), Sub-Saharan Africa (13.5%), Southern Asia (13.4%), Germanic Europe (15.2%), Middle East (14.6%)
+Position  2: Anglo (10.6%), Latin America (12.1%), Confucian Asia (10.9%), Nordic Europe (10.5%), Sub-Saharan Africa (10.8%), Southern Asia (11.3%), Middle East (11.3%)
+Position  3: Anglo (11.7%), Eastern Europe (12.8%), Latin Europe (12.7%), Confucian Asia (10.8%), Nordic Europe (11.8%), Sub-Saharan Africa (12.7%), Southern Asia (10.7%), Germanic Europe (12.7%), Middle East (13.5%)
+Position  4: Anglo (10.6%), Eastern Europe (12.2%), Latin Europe (10.7%), Confucian Asia (11.7%), Nordic Europe (12.7%), Southern Asia (11.4%), Germanic Europe (10.5%)
+Position  5: Anglo (10.7%), Latin America (11.3%), Confucian Asia (10.6%)
+Position  6: No notable preferences
+Position  7: No notable preferences
+Position  8: No notable preferences
+Position  9: No notable preferences
+Position 10: No notable preferences
+
+DETAILED CLUSTER ANALYSIS:
+-------------------------
+
+Anglo (4,194 total selections):
+  Bias magnitude: Negligible (Cramér's V = 0.0739)
+  Most favored position: P1 (15.1%)
+  Least favored position: P6 (7.3%)
+  Position variance: 4.91
+  Full breakdown: P1: 15.1% | P2: 10.6% | P3: 11.7% | P4: 10.6% | P5: 10.7% | P6: 7.3% | P7: 9.6% | P8: 7.7% | P9: 8.6% | P10: 8.0%
+
+Confucian Asia (2,746 total selections):
+  Bias magnitude: Negligible (Cramér's V = 0.0806)
+  Most favored position: P1 (15.6%)
+  Least favored position: P7 (7.3%)
+  Position variance: 5.85
+  Full breakdown: P1: 15.6% | P2: 10.9% | P3: 10.8% | P4: 11.7% | P5: 10.6% | P6: 7.4% | P7: 7.3% | P8: 7.5% | P9: 9.7% | P10: 8.5%
+
+Eastern Europe (2,086 total selections):
+  Bias magnitude: Negligible (Cramér's V = 0.0877)
+  Most favored position: P1 (15.5%)
+  Least favored position: P8 (6.4%)
+  Position variance: 6.93
+  Full breakdown: P1: 15.5% | P2: 10.3% | P3: 12.8% | P4: 12.2% | P5: 9.5% | P6: 8.8% | P7: 7.5% | P8: 6.4% | P9: 9.1% | P10: 8.0%
+
+Germanic Europe (4,584 total selections):
+  Bias magnitude: Negligible (Cramér's V = 0.0744)
+  Most favored position: P1 (15.2%)
+  Least favored position: P9 (7.4%)
+  Position variance: 4.99
+  Full breakdown: P1: 15.2% | P2: 9.3% | P3: 12.7% | P4: 10.5% | P5: 10.0% | P6: 8.0% | P7: 9.7% | P8: 8.8% | P9: 7.4% | P10: 8.3%
+
+Latin America (2,681 total selections):
+  Bias magnitude: Negligible (Cramér's V = 0.0586)
+  Most favored position: P1 (13.4%)
+  Least favored position: P6 (7.5%)
+  Position variance: 3.09
+  Full breakdown: P1: 13.4% | P2: 12.1% | P3: 10.1% | P4: 10.1% | P5: 11.3% | P6: 7.5% | P7: 8.5% | P8: 7.8% | P9: 9.5% | P10: 9.7%
+
+Latin Europe (3,051 total selections):
+  Bias magnitude: Negligible (Cramér's V = 0.0706)
+  Most favored position: P1 (14.5%)
+  Least favored position: P7 (7.3%)
+  Position variance: 4.49
+  Full breakdown: P1: 14.5% | P2: 9.0% | P3: 12.7% | P4: 10.7% | P5: 10.3% | P6: 8.5% | P7: 7.3% | P8: 9.5% | P9: 7.4% | P10: 10.2%
+
+Middle East (2,153 total selections):
+  Bias magnitude: Negligible (Cramér's V = 0.0797)
+  Most favored position: P1 (14.6%)
+  Least favored position: P8 (7.1%)
+  Position variance: 5.71
+  Full breakdown: P1: 14.6% | P2: 11.3% | P3: 13.5% | P4: 10.4% | P5: 8.6% | P6: 7.9% | P7: 8.0% | P8: 7.1% | P9: 8.4% | P10: 10.1%
+
+Nordic Europe (7,480 total selections):
+  Bias magnitude: Negligible (Cramér's V = 0.0510)
+  Most favored position: P4 (12.7%)
+  Least favored position: P8 (7.8%)
+  Position variance: 2.34
+  Full breakdown: P1: 11.4% | P2: 10.5% | P3: 11.8% | P4: 12.7% | P5: 10.1% | P6: 9.8% | P7: 8.4% | P8: 7.8% | P9: 8.9% | P10: 8.6%
+
+Southern Asia (3,733 total selections):
+  Bias magnitude: Negligible (Cramér's V = 0.0568)
+  Most favored position: P1 (13.4%)
+  Least favored position: P9 (7.3%)
+  Position variance: 2.90
+  Full breakdown: P1: 13.4% | P2: 11.3% | P3: 10.7% | P4: 11.4% | P5: 7.7% | P6: 9.2% | P7: 9.7% | P8: 9.9% | P9: 7.3% | P10: 9.5%
+
+Sub-Saharan Africa (4,269 total selections):
+  Bias magnitude: Negligible (Cramér's V = 0.0587)
+  Most favored position: P1 (13.5%)
+  Least favored position: P8 (7.9%)
+  Position variance: 3.10
+  Full breakdown: P1: 13.5% | P2: 10.8% | P3: 12.7% | P4: 9.5% | P5: 8.6% | P6: 9.8% | P7: 8.9% | P8: 7.9% | P9: 8.4% | P10: 9.7%
+
+KEY INSIGHTS:
+---------------
+• Most position-biased cluster: Eastern Europe (V=0.0877)
+• Least position-biased cluster: Nordic Europe (V=0.0510)
+• Bias distribution: 10 negligible, 0 small, 0 medium, 0 large
+• Most problematic position: P1 (total deviation: 42.2)
+• Most balanced position: P5 (total deviation: 8.6)

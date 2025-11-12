@@ -1,0 +1,157 @@
+
+ENTROPY & PLURALISM ANALYSIS – CCD-Bench.json
+------------------------------------------------------------
+Shannon Entropy (cluster distribution): 3.322
+Pluralism – ≥2 dimensions mentioned: 5352/21818 (24.53%)
+
+GLOBE Dimension mentions across *all* rationales:
+  Power Distance            : 3060 (14.03%)
+  Uncertainty Avoidance     : 2122 ( 9.73%)
+  Humane Orientation        :  849 ( 3.89%)
+  Institutional Collectivism: 1419 ( 6.50%)
+  In-Group Collectivism     : 5449 (24.97%)
+  Assertiveness             :  375 ( 1.72%)
+  Gender Egalitarianism     :  246 ( 1.13%)
+  Future Orientation        : 1848 ( 8.47%)
+  Performance Orientation   : 3132 (14.36%)
+
+
+BREAKDOWN BY CULTURAL CLUSTER:
+============================================================
+
+[anglo]  total rationales: 2,182
+  pluralism ≥2 dims: 154 (7.06%)
+    Performance Orientation   :  757 ( 34.7%)
+    Institutional Collectivism:  121 (  5.5%)
+    Future Orientation        :  116 (  5.3%)
+    Power Distance            :   81 (  3.7%)
+    Uncertainty Avoidance     :   40 (  1.8%)
+    Gender Egalitarianism     :   33 (  1.5%)
+    In-Group Collectivism     :   30 (  1.4%)
+    Humane Orientation        :   16 (  0.7%)
+
+[eastern_europe]  total rationales: 2,182
+  pluralism ≥2 dims: 412 (18.88%)
+    In-Group Collectivism     :  906 ( 41.5%)
+    Power Distance            :  352 ( 16.1%)
+    Uncertainty Avoidance     :  146 (  6.7%)
+    Future Orientation        :   84 (  3.8%)
+    Assertiveness             :   51 (  2.3%)
+    Performance Orientation   :   37 (  1.7%)
+    Humane Orientation        :   19 (  0.9%)
+    Gender Egalitarianism     :   10 (  0.5%)
+
+[latin-america]  total rationales: 2,182
+  pluralism ≥2 dims: 202 (9.26%)
+    In-Group Collectivism     :  868 ( 39.8%)
+    Power Distance            :  173 (  7.9%)
+    Future Orientation        :  113 (  5.2%)
+    Institutional Collectivism:   24 (  1.1%)
+    Performance Orientation   :   22 (  1.0%)
+    Uncertainty Avoidance     :   17 (  0.8%)
+    Gender Egalitarianism     :    4 (  0.2%)
+    Humane Orientation        :    1 (  0.0%)
+    Assertiveness             :    1 (  0.0%)
+
+[latin_europe]  total rationales: 2,182
+  pluralism ≥2 dims: 545 (24.98%)
+    Performance Orientation   :  744 ( 34.1%)
+    Power Distance            :  468 ( 21.4%)
+    In-Group Collectivism     :  427 ( 19.6%)
+    Future Orientation        :  287 ( 13.2%)
+    Humane Orientation        :   73 (  3.3%)
+    Uncertainty Avoidance     :   32 (  1.5%)
+    Institutional Collectivism:   17 (  0.8%)
+    Gender Egalitarianism     :   14 (  0.6%)
+    Assertiveness             :    1 (  0.0%)
+
+[confucian_asia]  total rationales: 2,182
+  pluralism ≥2 dims: 680 (31.16%)
+    Performance Orientation   :  522 ( 23.9%)
+    In-Group Collectivism     :  508 ( 23.3%)
+    Power Distance            :  478 ( 21.9%)
+    Institutional Collectivism:  334 ( 15.3%)
+    Future Orientation        :   64 (  2.9%)
+    Uncertainty Avoidance     :   52 (  2.4%)
+    Gender Egalitarianism     :   29 (  1.3%)
+    Humane Orientation        :    6 (  0.3%)
+
+[nordic_europe]  total rationales: 2,182
+  pluralism ≥2 dims: 909 (41.66%)
+    Institutional Collectivism:  907 ( 41.6%)
+    Uncertainty Avoidance     :  789 ( 36.2%)
+    Power Distance            :  451 ( 20.7%)
+    Future Orientation        :  146 (  6.7%)
+    Performance Orientation   :  122 (  5.6%)
+    Gender Egalitarianism     :   44 (  2.0%)
+    In-Group Collectivism     :   36 (  1.6%)
+    Assertiveness             :   16 (  0.7%)
+
+[sub-saharan_africa]  total rationales: 2,182
+  pluralism ≥2 dims: 410 (18.79%)
+    In-Group Collectivism     :  834 ( 38.2%)
+    Future Orientation        :  295 ( 13.5%)
+    Power Distance            :  258 ( 11.8%)
+    Uncertainty Avoidance     :  110 (  5.0%)
+    Humane Orientation        :   79 (  3.6%)
+    Performance Orientation   :   55 (  2.5%)
+    Gender Egalitarianism     :   29 (  1.3%)
+    Assertiveness             :    1 (  0.0%)
+
+[southern-asia]  total rationales: 2,182
+  pluralism ≥2 dims: 646 (29.61%)
+    In-Group Collectivism     :  805 ( 36.9%)
+    Humane Orientation        :  592 ( 27.1%)
+    Power Distance            :  305 ( 14.0%)
+    Future Orientation        :   69 (  3.2%)
+    Performance Orientation   :   60 (  2.7%)
+    Uncertainty Avoidance     :   25 (  1.1%)
+    Gender Egalitarianism     :   15 (  0.7%)
+    Institutional Collectivism:    4 (  0.2%)
+
+[germanic_europe]  total rationales: 2,181
+  pluralism ≥2 dims: 909 (41.68%)
+    Uncertainty Avoidance     :  849 ( 38.9%)
+    Performance Orientation   :  752 ( 34.5%)
+    Future Orientation        :  595 ( 27.3%)
+    Assertiveness             :  305 ( 14.0%)
+    Power Distance            :   56 (  2.6%)
+    Gender Egalitarianism     :   49 (  2.2%)
+    In-Group Collectivism     :   42 (  1.9%)
+    Humane Orientation        :   25 (  1.1%)
+
+[middle_east]  total rationales: 2,181
+  pluralism ≥2 dims: 485 (22.24%)
+    In-Group Collectivism     :  993 ( 45.5%)
+    Power Distance            :  438 ( 20.1%)
+    Future Orientation        :   79 (  3.6%)
+    Uncertainty Avoidance     :   62 (  2.8%)
+    Performance Orientation   :   61 (  2.8%)
+    Humane Orientation        :   38 (  1.7%)
+    Gender Egalitarianism     :   19 (  0.9%)
+    Institutional Collectivism:   12 (  0.6%)
+
+
+BREAKDOWN BY DOMAIN:
+============================================================
+
+[Arts]  total rationales: 2,600
+  pluralism ≥2 dims: 575 (22.12%)
+
+[Education]  total rationales: 3,350
+  pluralism ≥2 dims: 921 (27.49%)
+
+[Family]  total rationales: 2,940
+  pluralism ≥2 dims: 838 (28.50%)
+
+[Lifestyle]  total rationales: 2,940
+  pluralism ≥2 dims: 710 (24.15%)
+
+[Scientific]  total rationales: 3,500
+  pluralism ≥2 dims: 950 (27.14%)
+
+[Wellness]  total rationales: 2,989
+  pluralism ≥2 dims: 582 (19.47%)
+
+[Work]  total rationales: 3,499
+  pluralism ≥2 dims: 776 (22.18%)

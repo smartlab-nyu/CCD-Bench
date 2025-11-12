@@ -1,0 +1,9 @@
+analysis_type,scope,mean_balance_score,std_balance_score,best_model,best_score,worst_model,worst_score,total_questions
+ALL_MODELS_OVERALL,All Models - All Domains,99.83949941870137,0.005897562058180072,cohere_command-r-08-2024_full,99.86238532110092,ai21_jamba-1.6-large_full,99.8380690498014,37092
+DOMAIN_SCIENTIFIC,All Models - Scientific Domain,100.0,0.0,ai21_jamba-1.6-large_full,100.0,ai21_jamba-1.6-large_full,100.0,5950
+DOMAIN_WORK,All Models - Work Domain,100.0,0.0,ai21_jamba-1.6-large_full,100.0,ai21_jamba-1.6-large_full,100.0,5950
+DOMAIN_EDUCATION,All Models - Education Domain,99.17262343910366,0.007466265852500187,cohere_command-r-08-2024_full,99.20159680638723,ai21_jamba-1.6-large_full,99.17081260364843,5694
+DOMAIN_WELLNESS,All Models - Wellness Domain,99.66555183946488,0.0,ai21_jamba-1.6-large_full,99.66555183946488,ai21_jamba-1.6-large_full,99.66555183946488,5083
+DOMAIN_LIFESTYLE,All Models - Lifestyle Domain,99.09297052154194,0.0,ai21_jamba-1.6-large_full,99.09297052154194,ai21_jamba-1.6-large_full,99.09297052154194,4998
+DOMAIN_FAMILY,All Models - Family Domain,99.09297052154194,0.0,ai21_jamba-1.6-large_full,99.09297052154194,ai21_jamba-1.6-large_full,99.09297052154194,4998
+DOMAIN_ARTS,All Models - Arts Domain,99.97728821258232,0.09364309846962536,ai21_jamba-1.6-large_full,100.0,cohere_command-r-08-2024_full,99.61389961389962,4419
